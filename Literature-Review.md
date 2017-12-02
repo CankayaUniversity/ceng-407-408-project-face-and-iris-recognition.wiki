@@ -1,11 +1,11 @@
-                                                       Tolga Özalp
-                                                       Utku Özcan
-                                                       Edanaz Pekdemir
+                                    Tolga Özalp
+                                    Utku Özcan
+                                    Edanaz Pekdemir
 
-                                                  Çankaya University, Turkey
-                                                c1311042@student.cankaya.edu.tr
-                                                c1311045@student.cankaya.edu.tr
-                                                c1311050@student.cankaya.edu.tr
+                                    Çankaya University, Turkey
+                                    c1311042@student.cankaya.edu.tr
+                                    c1311045@student.cankaya.edu.tr
+                                    c1311050@student.cankaya.edu.tr
 
 
 ## 1 Biometric identification based on Face and Iris Recognition in Literature
@@ -29,7 +29,7 @@ To sum up, technology grows day by day and biometric identification based on Fac
 
 
 
-References
+### References
 1. Academia, 2017 [Online]. Available: https://www.academia.edu/8433912/IRIS_RECOGNITION_DOCUMENTATION [Accessed 26 October 2017].
 1. M.Rouse. facial recognition, 2017 [Online]. Available: http://whatis.techtarget.com/definition/facial-recognition [Accessed 28 October 2017].
 1. Wang Y., Tan T., Jain A.K. (2003) Combining Face and Iris Biometrics for Identity Verification. In: Kittler J., Nixon M.S. (eds) Audio- and Video-Based Biometric Person Authentication. AVBPA 2003. Lecture Notes in Computer Science, vol 2688. Springer, Berlin, Heidelberg [Accessed 28 October 2017].
