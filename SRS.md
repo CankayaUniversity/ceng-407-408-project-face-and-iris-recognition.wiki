@@ -1,0 +1,56 @@
+## 1.0. Introduction
+
+### 1.1. Purpose
+The purpose of this System Requirement Specification document is describing the security system which is called  Biometric identification based on Face and  Iris Recognition. This system aims to provide a security system which holds a personal information keep in safe and decrease the rate of information theft against who want to steal your private information. This document includes detailed information about requirements of the project. It also identifies the function and non-functional requirements with a use case diagram. Overall, this document is used for how to users interact with the system and understand how the mechanism work at backend without any problems and explains how concerns of the stakeholders are met.
+### 1.2. Scope of Project
+Most of the people are using a private computer to do their jobs in the company and they hide information in documents which relevant to work. Some information can be public and this files that are not important, if they are seized by someone else, but some files need a special protection system which is in the high-level secret status because people are wasting their time for hours on end and some hacker can steal their information from victim’s computer easily without any protection system and worst of all, people are unprepared for this situation. The application to be improved is Recognition of Human Iris and Face Patterns for Biometric Identification. This project involves developing an iris detection system in order to verify the uniqueness of the human iris and face by detecting the iris pattern from the image.
+
+ We offer a high-level security system which is the Biometric based on Face and Iris Recognition for a company who want to save their information from hacker or information theft. The company should identify chosen workers to the security system according to document while using their iris and face pattern on the camera. After registration done, only chosen workers can access the high-level secret documents, if iris and face recognition can be done correctly. We are using Scale-invariant feature transform (SIFT) which is the fastest and reliable algorithm for working security system process. It is also more accurate than any other descriptors and it is independent of rotation, luminance, and scale, so its acceptable level is higher than other algorithms. Also acceptable level can be adjustable according to company’s request. While the people registration to the system, SIFT algorithm gets their image as a grayscale and create a matrix according to a pattern of iris and face, then it makes features personally from a created matrix and transfers the features to the database. When the people define their identity on the system, the SIFT algorithm gets current user’s features and it searches that features exist in the database or not. If exist, login can be done correctly, but if not exist in the database, the user cannot access the document which includes high-level secret information.
+
+There are actors in the security system which are the worker and admin. Admin should identify worker to the system without any problem and worker should adjust position during interacting with the iris and face recognition on the camera for capturing best features. In addition, admin should update worker information on the database because some worker can wear a lens or worker can be injured in the face, so the admin should intervene to a situation with manually.
+
+### 1.3. Glossary
+Worker:	A person whose Iris and Face is to be recognized
+
+Admin:	A person who handles the application and enrolls a person image in the database
+
+Database:	Collection of all the information about the image of eye and data of a person
+
+SIFT:	Fastest and reliable algorithm for using security system process
+
+Face and Iris Recognition:	Control system for using human iris and face for login to the system
+
+Stakeholders:	Any person who has contributed to the project
+
+Features:	Result of information of the matrix which derives from grayscale image
+
+Grayscale:	A range of grey shades from white to black, as used in a monochrome display or printout[1]
+
+### 1.4. References
+[1] Rouse, M. (2010, May). What is grayscale? – Definition from WhatIs.com. Retrieved December 03, 2017, from http://whatis.techtarget.com/definition/grayscale
+
+### 1.5. OverView of Document
+This will be the content and organization of the rest of this document
+
+
+·	Chapter 2 will provide the overall description of the application.
+
+·	Chapter 2.1 will contain the System Environment for the application
+
+·	Chapter 2.2 will contain the Functional Requirements Specification for the application
+
+·	Chapter 2.3 will contain the User Interface Specification for the application
+
+·	Chapter 2.4 will contain the Non-Functional Requirements for the application
+
+·	Chapter 3 will contain the Requirement Specification for the application
+
+·	Chapter 3.1 will contain the External Interface Requirements for the application
+
+·	Chapter 3.2 will contain the Functional Requirements for the application
+
+·	Chapter 3.3 will contain the Detailed Non-Functional Requirements for the application
+
+·	Chapter 3.4 will contain the System Evolution for the application
+
+
