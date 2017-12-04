@@ -1,1 +1,8 @@
-Welcome to the ceng-407-408-project-face-and-iris-recognition wiki!
+Biometric Identification based on Face and Iris Recognition
+
+Tolga ÖZALP-201311042,
+Utku ÖZCAN-201311045,
+Edanaz PEKDEMİR-201311050
+
+### Project Description
+Biometrics is a process of recognizing an individual by using his/her unique characteristics. This project aims to identify an individual based on his/her face and iris. The system will perform biometric security check using biometric measurements. It will take the measurements of eye iris and face and will compare them to the entire database of registered individuals who are eligible to access a certain folder in the system. 
