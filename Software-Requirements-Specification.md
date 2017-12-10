@@ -127,3 +127,29 @@ This will be the content and organization of the rest of this document
 ### 2.1 System Environment
 This application is Iris and Face Recognition System as seens as Figure 1. Firstly, A person’s image should be provided using camera. Then, camera transfers it to the Iris and Face Recognition System. Next, image is preprocessed for features of face and iris. After that, they are compared with image in the system database and matched. The System Admin can do add and delete operations in database, can set approppriate match rate of accepting user and handle whole application.
 <img src="https://i.hizliresim.com/ROjBGR.jpg">
+
+                    Figure 1 System Environment Use Case
+### 2.1.1 Development methodology
+While developing the project, we have decided to use Scrum which is an agile software development methodology. Scrum is part of the Agile movement. Agile is a response to the failure of the dominant software development project management and borrows many principles from lean manufacturing. In scrum, it has a sprint which includes work to do in project. It takes a while almost between 2 and 4 weeks. If you add work to the sprint, you can not remove that work from the sprint. The team who developed the project should have a daily meeting every morning which should be maximum 10-15 minutes. Scrum has three major roles which are scrum master, project owner and development team. Scrum master generally manages the development team, product owner delivers the requirements. Development team is the team of developers who work on the project together according to schedule. There are several advantages of Scrum, Firstly, sprint releases end of the each sprint. The team does not have to act according to product owner, the team identifies their priority. Delivery happens according to the velocity of the team and development tools work like cross functional. The team should use burndown graphics at project. The scrum board rebuilds while beginning of the each sprint. In addition, the scrum methodology is incremental and iterative, so we can change required changes at project according to customer feedback.
+### 2.2 Functional Requirements Specification
+In this section, use cases are outlined for every single actor. System admin is main actor and just one use case belongs to the user. Functional Requirements of Requirement Spesicification and this section are similar to each other.
+### 2.3 User Interface Specification
+The framework holder is anticipated to be Windows proficient and to be able to utilize button, pull-down menus, and comparative devices. A window with graphical client interface will be utilized. To begin with of all we have chosen to store the highlights of iris of the pictures of eye of people and utilize those highlights for acknowledgment. In case the input image's highlights coordinate up with the already put away highlights in the database, at that point a message will be shown illuminating a effective acknowledgment along with the subtle elements of the comparing individual. This is an unique plan. In the plan stage of the Iris Acknowledgment framework, the lay out of the required screen designs, report formats and menu structures will be chosen on.
+### 2.4 Non-Functional Requirements
+In the Face and Iris Recognition system, the input is image. The system will be implemented in MATLAB. MySQL database will be used. Windows operating system will execute the system.
+### PerfoThe system Requirements
+System will accept or reject user in 4 seconds, after scanning.
+## 3.0. Requirements Specification
+### 3.1 External Interface Requirements
+### 3.1.1. User Interfaces
+The user interface will run on Windows.
+### 3.1.2. Hardware Interfaces
+The Face and Iris Recognition system requires a camera. Camera requires necessary driver installed within the operating system. Also, it requires 1 USB port on the PC.
+### 3.1.3. Software Interfaces
+There are no external software interface requirements.
+### 3.1.4. Communication Interfaces
+There are no external communications interface requirements
+
+## 3.2 Functional Requirements
+Use Case Diagram
+Use Case Diagram (UCD) for this project is shown in the Figure 2. After some analysis about the system development process, The Use Case Diagram is created. This User Case Diagram can be modified during later parts of the project.
