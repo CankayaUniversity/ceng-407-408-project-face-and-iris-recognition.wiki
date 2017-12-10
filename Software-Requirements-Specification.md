@@ -123,3 +123,7 @@ This will be the content and organization of the rest of this document
 * · Chapter 3.4 will contain the System Evolution for the application
 * · Chapter 3.5 will contain the Performance Requirements
 
+## 2.0. Overall Description
+### 2.1 System Environment
+This application is Iris and Face Recognition System as seens as Figure 1. Firstly, A person’s image should be provided using camera. Then, camera transfers it to the Iris and Face Recognition System. Next, image is preprocessed for features of face and iris. After that, they are compared with image in the system database and matched. The System Admin can do add and delete operations in database, can set approppriate match rate of accepting user and handle whole application.
+<img src="https://i.hizliresim.com/ROjBGR.jpg">
