@@ -100,28 +100,26 @@ There are actors in the security system which are the worker and admin. Admin sh
 
 ### 1.5. OverView of Document
 This will be the content and organization of the rest of this document
-
-
-·	Chapter 2 will provide the overall description of the application.
-
-·	Chapter 2.1 will contain the System Environment for the application
-
-·	Chapter 2.2 will contain the Functional Requirements Specification for the application
-
-·	Chapter 2.3 will contain the User Interface Specification for the application
-
-·	Chapter 2.4 will contain the Non-Functional Requirements for the application
-
-·	Chapter 3 will contain the Requirement Specification for the application
-
-·	Chapter 3.1 will contain the External Interface Requirements for the application
-
-·	Chapter 3.2 will contain the Functional Requirements for the application
-
-·	Chapter 3.3 will contain the Detailed Non-Functional Requirements for the application
-
-·	Chapter 3.4 will contain the System Evolution for the application
-
-·	Chapter 3.5 will contain Performance Requirements
-
+* · Chapter 2 will provide the overall description of the application.
+* · Chapter 2.1 will contain the System Environment for the application
+* · Chapter 2.2 will contain the Functional Requirements Specification for the application
+* · Chapter 2.3 will contain the User Interface Specification for the application
+* · Chapter 2.4 will contain the Non-Functional Requirements for the application
+* · Chapter 3 will contain the Requirement Specification for the application
+* · Chapter 3.1 will contain the External Interface Requirements for the application
+* · Chapter 3.1.1 will contain User Interfaces
+* · Chapter 3.1.2 will contain Hardware Interfaces
+* · Chapter 3.1.3 will contain Software Interfaces
+* · Chapter 3.1.4 will contain Communication Interfaces
+* · Chapter 3.2 will contain the Functional Requirements for the application
+* · Chapter 3.2.1 will contain Person Use Case
+* · Chapter 3.2.2 will contain Register Use Case
+* · Chapter 3.2.3 will contain Image Acquisition Use Case
+* · Chapter 3.2.4 will contain System Login Use Case
+* · Chapter 3.2.5 will contain Get Result Use Case
+* · Chapter 3.2.6 will contain Update Person Use Case
+* · Chapter 3.2.7 will contain Set Configurations Use Case
+* · Chapter 3.3 will contain the Detailed Non-Functional Requirements for the application
+* · Chapter 3.4 will contain the System Evolution for the application
+* · Chapter 3.5 will contain the Performance Requirements
 
