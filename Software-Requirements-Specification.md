@@ -1,3 +1,41 @@
+Table of Contents
+###  1.Introduction 
+*  1.1 Purpose 
+*  1.2 Scope of Project 
+*  1.3 Glossary 
+*  1.4 References 
+*  1.5 Overview of Document 
+### 2.Overall Description 
+* 2.1 System Environment 
+* 2.1.1. Development Methodology 
+* 2.2 Functional Requirements Specification 
+* 2.3 User Specification
+* 2.4 Non-Functional Requirements 
+### 3. Requirement Specification 
+  ### 3.1 External Interface Requirements 
+* 3.1.1. User Interfaces 
+* 3.1.2. Hardware Interfaces
+* 3.1.3. Software Interfaces 
+* 3.1.4. Communication Interfaces 
+    ### 3.2 Functional Requirements 
+* 3.2.1. Person Use Case 
+* 3.2.2. Register Use Case 
+* 3.2.3. Image Acquisition Use Case 
+* 3.2.4. System Login Use Case 
+* 3.2.5. Get Result Use Case 
+* 3.2.6. Update Person Use Case 
+* 3.2.7. Set Configurations Use Case 
+     ### 3.3 Detailed Non-Functional Requirements 
+* 3.3.1. Logical Structure of Data 
+* 3.3.2. Security 
+* 3.3.3. Maintainability 
+* 3.3.4. Portability 
+* 3.4 System Evolution 
+* 3.5 Performance Requirements 
+### List of Figures
+* Figure 1 System Environment Use Case 
+* Figure 2 Functional Requirements Use Case 
+* Figure 3 Logical Structure of Data 
 ## 1.0. Introduction
 
 ### 1.1. Purpose
