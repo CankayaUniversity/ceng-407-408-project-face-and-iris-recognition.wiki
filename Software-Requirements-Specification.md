@@ -1,4 +1,4 @@
-Table of Contents
+## Table of Contents
 ###  1.Introduction 
 *  1.1 Purpose 
 *  1.2 Scope of Project 
@@ -153,3 +153,46 @@ There are no external communications interface requirements
 ## 3.2 Functional Requirements
 Use Case Diagram
 Use Case Diagram (UCD) for this project is shown in the Figure 2. After some analysis about the system development process, The Use Case Diagram is created. This User Case Diagram can be modified during later parts of the project.
+
+<img src="https://i.hizliresim.com/3pkP39.png">
+
+### 3.2.1 Person Use Case
+### Specification of actors
+In the analysis stage of the Face and Iris Recognition System development process, actors below are described so far.
+
+<img src="https://i.hizliresim.com/MajWbM.png">
+
+### 3.2.2 Register Use Case
+### Specification of Use Cases
+<img src="https://i.hizliresim.com/jQdjDW.png">
+
+<img src="https://i.hizliresim.com/2Ep5dd.png">
+
+<img src="https://i.hizliresim.com/rJGR4P.png">
+
+<img src="https://i.hizliresim.com/9DjE18.png">
+
+<img src="https://resmim.net/f/m1KK2j.png" />
+
+## 3.3 Detailed Non-Functional Requirements
+Features of the face and iris of the image will be stored in database instead of whole image because it will use less memory and processing will be fast.
+### 3.3.1 Logical Structure of the Data
+
+<img src="https://resmim.net/f/j8gsBr.png" />
+
+### 3.3.2 Security
+The computer that runs the program will have its own security. Only the System Admin will login to system with his/her username and password. The person whose face and iris is recognized will access to view the output.
+### 3.3.3 Maintainability
+As a tool to obtain the ease of maintainability UML will be used in the development process.
+### 3.3.4 Portability
+To ensure portability, the application will be developed in MATLAB language.
+## 3.4 System Evolution
+The Face and Iris Recognition application is developed in MATLAB. The database we will use is MYSQL.
+
+## 3.5 Performance Requirement
+Camera’s visual must run smoothly without any error and delay more than 4sec to get image of user. This requirement is depended on many aspects of the user pc. Minimum requirements for running FIRec are:
+1. GPU: Intel HD Graphics
+1. CPU: Intel Celeron
+1. Camera: Minimum 2MP Camera
+1. USB port: 1x USB 2.0 or better port
+1. Operating system: Windows XP or better
