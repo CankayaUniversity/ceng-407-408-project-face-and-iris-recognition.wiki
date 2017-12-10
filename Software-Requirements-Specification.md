@@ -125,26 +125,26 @@ This will be the content and organization of the rest of this document
 
 ## 2.0. Overall Description
 ### 2.1 System Environment
-This application is Iris and Face Recognition System as seens as Figure 1. Firstly, A person’s image should be provided using camera. Then, camera transfers it to the Iris and Face Recognition System. Next, image is preprocessed for features of face and iris. After that, they are compared with image in the system database and matched. The System Admin can do add and delete operations in database, can set approppriate match rate of accepting user and handle whole application.
+This application is Iris and Face Recognition System as seems as Figure 1. Firstly, A person’s image should be provided using the camera. Then, camera transfers it to the Iris and Face Recognition System. Next, an image is preprocessed for features of face and iris. After that, they are compared with an image in the system database and matched. The System Admin can do add and delete operations in the database, can set appropriate match rate of accepting user and handle whole application.
 <img src="https://i.hizliresim.com/ROjBGR.jpg">
 
                     Figure 1 System Environment Use Case
 ### 2.1.1 Development methodology
-While developing the project, we have decided to use Scrum which is an agile software development methodology. Scrum is part of the Agile movement. Agile is a response to the failure of the dominant software development project management and borrows many principles from lean manufacturing. In scrum, it has a sprint which includes work to do in project. It takes a while almost between 2 and 4 weeks. If you add work to the sprint, you can not remove that work from the sprint. The team who developed the project should have a daily meeting every morning which should be maximum 10-15 minutes. Scrum has three major roles which are scrum master, project owner and development team. Scrum master generally manages the development team, product owner delivers the requirements. Development team is the team of developers who work on the project together according to schedule. There are several advantages of Scrum, Firstly, sprint releases end of the each sprint. The team does not have to act according to product owner, the team identifies their priority. Delivery happens according to the velocity of the team and development tools work like cross functional. The team should use burndown graphics at project. The scrum board rebuilds while beginning of the each sprint. In addition, the scrum methodology is incremental and iterative, so we can change required changes at project according to customer feedback.
+While developing the project, we have decided to use Scrum which is an agile software development methodology. Scrum is part of the Agile movement. Agile is a response to the failure of the dominant software development project management and borrows many principles from lean manufacturing. In a scrum, it has a sprint which includes work to do in the project. It takes a while almost between 2 and 4 weeks. If you add work to the sprint, you can not remove that work from the sprint. The team who developed the project should have a daily meeting every morning which should be maximum 10-15 minutes. Scrum has three major roles which are a scrum master, project owner, and development team. Scrum master generally manages the development team, product owner delivers the requirements. A development team is the team of developers who work on the project together according to schedule. There are several advantages of Scrum, Firstly, sprint releases end of each sprint. The team does not have to act according to the product owner, the team identifies their priority. Delivery happens according to the velocity of the team and development tools work like cross-functional. The team should use burndown graphics at a project. The scrum board rebuilds while the beginning of each sprint. In addition, the scrum methodology is incremental and iterative, so we can change required changes at project according to customer feedback.
 ### 2.2 Functional Requirements Specification
-In this section, use cases are outlined for every single actor. System admin is main actor and just one use case belongs to the user. Functional Requirements of Requirement Spesicification and this section are similar to each other.
+In this section, use cases are outlined for every single actor. System admin is the main actor and just one use case belongs to the user. Functional Requirements of Requirement Specification and this section are similar to each other.
 ### 2.3 User Interface Specification
-The framework holder is anticipated to be Windows proficient and to be able to utilize button, pull-down menus, and comparative devices. A window with graphical client interface will be utilized. To begin with of all we have chosen to store the highlights of iris of the pictures of eye of people and utilize those highlights for acknowledgment. In case the input image's highlights coordinate up with the already put away highlights in the database, at that point a message will be shown illuminating a effective acknowledgment along with the subtle elements of the comparing individual. This is an unique plan. In the plan stage of the Iris Acknowledgment framework, the lay out of the required screen designs, report formats and menu structures will be chosen on.
+The framework holder is anticipated to be Windows proficient and to be able to utilize button, pull-down menus, and comparative devices. A window with graphical client interface will be utilized. To begin with, of all we have chosen to store the highlights of iris of the pictures of an eye of people and utilize those highlights for acknowledgment. In case the input image's highlights coordinate up with the already put away highlights in the database, at that point a message will be shown illuminating an effective acknowledgment along with the subtle elements of the comparing individual. This is a unique plan. In the planning stage of the Iris Acknowledgment framework, the layout of the required screen designs, report formats, and menu structures will be chosen on.
 ### 2.4 Non-Functional Requirements
-In the Face and Iris Recognition system, the input is image. The system will be implemented in MATLAB. MySQL database will be used. Windows operating system will execute the system.
+In the Face and Iris Recognition system, the input is an image. The system will be implemented in MATLAB. MySQL database will be used. Windows operating system will execute the system.
 ### PerfoThe system Requirements
-System will accept or reject user in 4 seconds, after scanning.
+The system will accept or reject user in 4 seconds, after scanning.
 ## 3.0. Requirements Specification
 ### 3.1 External Interface Requirements
 ### 3.1.1. User Interfaces
 The user interface will run on Windows.
 ### 3.1.2. Hardware Interfaces
-The Face and Iris Recognition system requires a camera. Camera requires necessary driver installed within the operating system. Also, it requires 1 USB port on the PC.
+The Face and Iris Recognition system require a camera. The camera requires necessary driver installed within the operating system. Also, it requires 1 USB port on the PC.
 ### 3.1.3. Software Interfaces
 There are no external software interface requirements.
 ### 3.1.4. Communication Interfaces
@@ -152,7 +152,7 @@ There are no external communications interface requirements
 
 ## 3.2 Functional Requirements
 Use Case Diagram
-Use Case Diagram (UCD) for this project is shown in the Figure 2. After some analysis about the system development process, The Use Case Diagram is created. This User Case Diagram can be modified during later parts of the project.
+Use Case Diagram (UCD) for this project is shown in Figure 2. After some analysis of the system development process, The Use Case Diagram is created. This User Case Diagram can be modified during later parts of the project.
 
 <img src="https://i.hizliresim.com/3pkP39.png">
 
@@ -175,22 +175,22 @@ In the analysis stage of the Face and Iris Recognition System development proces
 <img src="https://resmim.net/f/m1KK2j.png" />
 
 ## 3.3 Detailed Non-Functional Requirements
-Features of the face and iris of the image will be stored in database instead of whole image because it will use less memory and processing will be fast.
+Features of the face and iris of the image will be stored in the database instead of the whole image because it will use less memory and processing will be fast.
 ### 3.3.1 Logical Structure of the Data
 
 <img src="https://resmim.net/f/j8gsBr.png" />
 
 ### 3.3.2 Security
-The computer that runs the program will have its own security. Only the System Admin will login to system with his/her username and password. The person whose face and iris is recognized will access to view the output.
+The computer that runs the program will have its own security. Only the System Admin will log in to the system with his/her username and password. The person whose face and the iris are recognized will access to view the output.
 ### 3.3.3 Maintainability
 As a tool to obtain the ease of maintainability UML will be used in the development process.
 ### 3.3.4 Portability
 To ensure portability, the application will be developed in MATLAB language.
 ## 3.4 System Evolution
-The Face and Iris Recognition application is developed in MATLAB. The database we will use is MYSQL.
+The Face and Iris Recognition application are developed in MATLAB. The database we will use is MYSQL.
 
 ## 3.5 Performance Requirement
-Camera’s visual must run smoothly without any error and delay more than 4sec to get image of user. This requirement is depended on many aspects of the user pc. Minimum requirements for running FIRec are:
+Camera’s visual must run smoothly without any error and delay more than 4sec to get the image of the user. This requirement is depended on many aspects of the user pc. Minimum requirements for running FIRec are:
 1. GPU: Intel HD Graphics
 1. CPU: Intel Celeron
 1. Camera: Minimum 2MP Camera
