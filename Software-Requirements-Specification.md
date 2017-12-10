@@ -10,21 +10,52 @@ Most of the people are using a private computer to do their jobs in the company 
 There are actors in the security system which are the worker and admin. Admin should identify worker to the system without any problem and worker should adjust position during interacting with the iris and face recognition on the camera for capturing best features. In addition, admin should update worker information on the database because some worker can wear a lens or worker can be injured in the face, so the admin should intervene to a situation with manually.
 
 ### 1.3. Glossary
-Worker:	A person whose Iris and Face is to be recognized
-
-Admin:	A person who handles the application and enrolls a person image in the database
-
-Database:	Collection of all the information about the image of eye and data of a person
-
-SIFT:	Fastest and reliable algorithm for using security system process
-
-Face and Iris Recognition:	Control system for using human iris and face for login to the system
-
-Stakeholders:	Any person who has contributed to the project
-
-Features:	Result of information of the matrix which derives from grayscale image
-
-Grayscale:	A range of grey shades from white to black, as used in a monochrome display or printout[1]
+<table>
+  <tr>
+    <th>Term</th>
+    <th>Definition</th>   
+  </tr>
+  <tr>
+    <td>Worker</td>
+    <td >A person whose Iris and Face is to be recognized</td>
+    
+  </tr>
+  <tr>
+    <td>Admin</td>
+    <td>A person who handles the application and enrolls a person image in the database</td>
+    
+  </tr>
+  <tr>
+    <td>Database</td>
+    <td>Collection of all the information about the image of eye and data of a person</td>
+    
+  </tr>
+  <tr>
+    <td>SIFT</td>
+    <td>Fastest and reliable algorithm for using security system process</td>
+    
+  </tr>
+  <tr>
+    <td>Face and Iris Recognition</td>
+    <td>Control system for using human iris and face for login to the system</td>
+    
+  </tr>
+  <tr>
+    <td>Stakeholders</td>
+    <td>Any person who has contributed to the project</td>
+  
+  </tr>
+<tr>
+    <td>Features</td>
+    <td>Result of information of the matrix which derives from grayscale image</td>
+    
+  </tr>
+<tr>
+    <td>Grayscale</td>
+    <td>A range of grey shades from white to black, as used in a monochrome display or printout[1]</td>
+    
+  </tr>
+</table>
 
 ### 1.4. References
 [1] Rouse, M. (2010, May). What is grayscale? – Definition from WhatIs.com. Retrieved December 03, 2017, from http://whatis.techtarget.com/definition/grayscale
