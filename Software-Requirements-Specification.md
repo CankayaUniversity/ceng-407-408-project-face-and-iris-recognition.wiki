@@ -84,4 +84,6 @@ This will be the content and organization of the rest of this document
 
 ·	Chapter 3.4 will contain the System Evolution for the application
 
+·	Chapter 3.5 will contain Performance Requirements
+
 
