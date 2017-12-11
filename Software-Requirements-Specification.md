@@ -195,15 +195,21 @@ In the analysis stage of the Face and Iris Recognition System development proces
 ### 3.2.2 Register Use Case
 
 ### Specification of Use Cases
-<img src="https://i.hizliresim.com/jQdjDW.png">
 
-<img src="https://i.hizliresim.com/2Ep5dd.png">
+### 3.2.3 Image Acquisition Use Case
+<img src="https://i.hizliresim.com/mJ06b2.png">
 
-<img src="https://i.hizliresim.com/rJGR4P.png">
+### 3.2.4 Systen Login Use Case
+<img src="https://i.hizliresim.com/2Ep1dO.png">
 
-<img src="https://i.hizliresim.com/9DjE18.png">
+### 3.2.5 Get Result Use Case
+<img src="https://i.hizliresim.com/7yjgJr.png">
 
-<img src="https://resmim.net/f/m1KK2j.png" />
+### 3.2.6 Update Person Use Case
+<img src="https://i.hizliresim.com/Ayj7MQ.png">
+
+### 3.2.7 Set Configurations Use Case
+<img src="https://i.hizliresim.com/GyjRAv.png">
 
 ## 3.3 Detailed Non-Functional Requirements
 <p align="justify">Features of the face and iris of the image will be stored in the database instead of the whole image because it will use less memory and processing will be fast.</p>
