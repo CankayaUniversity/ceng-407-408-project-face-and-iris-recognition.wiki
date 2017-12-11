@@ -1,12 +1,4 @@
-                                    Tolga Özalp
-                                    Utku Özcan
-                                    Edanaz Pekdemir
-
-                                    Çankaya University, Turkey
-                                    c1311042@student.cankaya.edu.tr
-                                    c1311045@student.cankaya.edu.tr
-                                    c1311050@student.cankaya.edu.tr
-
+                      
 ### Abstract
 Today, we are living in the technology age and because of this technology is evolving rapidly and grows day by day. Most of the people and companies are using technological products which include their privacy, so they want to keep safe their information freely. In the light of that information, some scientists have tried to produce a new product to which provide people's private information keep in safely and avoiding the information theft. As a result of these, scientist developed Face and Iris recognition system which is the products that are the safest and easiest to use according to other security products, except those advantages, Face and Iris recognition system still has some shortcomings like illumination, external factors, so Face and Iris recognition algorithms should develop for reaching highest matching rate.
 ### 1 Biometrics
