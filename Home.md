@@ -1,4 +1,4 @@
-Biometric Identification based on Face and Iris Recognition
+### Biometric Identification based on Face and Iris Recognition
 
 Tolga ÖZALP-201311042,
 Utku ÖZCAN-201311045,
