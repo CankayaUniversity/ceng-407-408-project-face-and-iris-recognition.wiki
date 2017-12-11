@@ -29,7 +29,7 @@
    <li>3.1.4 Communication Interfaces</li></ul></li>
    <li>3.2 Functional Requirements
    <ul>
-   <li>3.2.1 Person Use Case</li>
+   <li>3.2.1 Employee Use Case</li>
    <li>3.2.2 Register Use Case</li>
    <li>3.2.3 Image Acquisition Use Case</li>
    <li>3.2.4 System Login Use Case</li>
@@ -64,7 +64,7 @@
 
 <p align="justify">We offer a high-level security system which is the Biometric based on Face and Iris Recognition for a company who want to save their information from a hacker or information theft. The company should identify chosen workers to the security system according to document while using their iris and face pattern on the camera. After registration done, only chosen workers can access the high-level secret documents, if iris and face recognition can be done correctly. We are using Scale-invariant feature transform (SIFT) which is the fastest and reliable algorithm for working security system process. It is also more accurate than any other descriptors and it is independent of rotation, luminance, and scale, so its acceptable level is higher than other algorithms. Also the acceptable level of Face and Iris recognition can be adjustable according to company’s request. While the people registration to the system, SIFT algorithm gets their image as a grayscale and create a matrix according to a pattern of iris and face, then it makes features personally from a created matrix and transfers the features to the database. When the people define their identity on the system, the SIFT algorithm gets current user’s features and it searches that features exist in the database or not. If exist, login can be done correctly, but if not exist in the database, the user cannot access the document which includes high-level secret information.</p>
 
-<p align="justify">There are actors in the security system which are the worker and admin. Admin should register worker to the system without any problem and worker should adjust position during interacting with the iris and face recognition on the camera for capturing best features. In addition, admin should update worker information on the database because some worker can wear a lens or worker can be injured in the face, so the admin should intervene to a situation with manually.</p>
+<p align="justify">There are actors in the security system which are the worker and admin. Admin should register worker to the system without any problem and the worker should adjust position during interacting with the iris and face recognition on the camera for capturing best features. In addition, admin should update worker information on the database because some worker can wear a lens or worker can be injured in the face, so the admin should intervene to a situation with manually.</p>
 
 ### 1.3. Glossary
 <table>
@@ -131,7 +131,7 @@ This will be the content and organization of the rest of this document
 * · Chapter 3.1.3 will contain Software Interfaces
 * · Chapter 3.1.4 will contain Communication Interfaces
 * · Chapter 3.2 will contain the Functional Requirements for the application
-* · Chapter 3.2.1 will contain Person Use Case
+* · Chapter 3.2.1 will contain Employee Use Case
 * · Chapter 3.2.2 will contain Register Use Case
 * · Chapter 3.2.3 will contain Image Acquisition Use Case
 * · Chapter 3.2.4 will contain System Login Use Case
