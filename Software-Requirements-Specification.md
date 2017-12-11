@@ -12,7 +12,8 @@
 * 2.3 User Specification
 * 2.4 Non-Functional Requirements 
 ### 3. Requirement Specification 
-  ### 3.1 External Interface Requirements 
+
+   ### 3.1 External Interface Requirements 
 * 3.1.1. User Interfaces 
 * 3.1.2. Hardware Interfaces
 * 3.1.3. Software Interfaces 
@@ -39,13 +40,14 @@
 ## 1.0. Introduction
 
 ### 1.1. Purpose
-The purpose of this System Requirement Specification document is describing the security system which is called  Biometric identification based on Face and  Iris Recognition. This system aims to provide a security system which holds a personal information keep in safe and decrease the rate of information theft against who want to steal your private information. This document includes detailed information about requirements of the project. It also identifies the function and non-functional requirements with a use case diagram. Overall, this document is used for how to users interact with the system and understand how the mechanism work at backend without any problems and explains how concerns of the stakeholders are met.
+<p align="justify">The purpose of this System Requirement Specification document is describing the security system which is called  Biometric identification based on Face and  Iris Recognition. This system aims to provide a security system which holds a personal information keep in safe and decrease the rate of information theft against who want to steal your private information. This document includes detailed information about requirements of the project. It also identifies the function and non-functional requirements with a use case diagram. Overall, this document is used for how to users interact with the system and understand how the mechanism work at backend without any problems and explains how concerns of the stakeholders are met.</p>
+
 ### 1.2. Scope of Project
-Most of the people are using a private computer to do their jobs in the company and they hide information in documents which relevant to work. Some information can be public and this files that are not important, if they are seized by someone else, but some files need a special protection system which is in the high-level secret status because people are wasting their time for hours on end and some hacker can steal their information from victim’s computer easily without any protection system and worst of all, people are unprepared for this situation. The application to be improved is Recognition of Human Iris and Face Patterns for Biometric Identification. This project involves developing an iris detection system in order to verify the uniqueness of the human iris and face by detecting the iris pattern from the image.
+<p align="justify">Most of the people are using a private computer to do their jobs in the company and they hide information in documents which relevant to work. Some information can be public and this files that are not important, if they are seized by someone else, but some files need a special protection system which is in the high-level secret status because people are wasting their time for hours on end and some hacker can steal their information from victim’s computer easily without any protection system and worst of all, people are unprepared for this situation. The application to be improved is Recognition of Human Iris and Face Patterns for Biometric Identification. This project involves developing an iris detection system in order to verify the uniqueness of the human iris and face by detecting the iris pattern from the image.</p>
 
- We offer a high-level security system which is the Biometric based on Face and Iris Recognition for a company who want to save their information from hacker or information theft. The company should identify chosen workers to the security system according to document while using their iris and face pattern on the camera. After registration done, only chosen workers can access the high-level secret documents, if iris and face recognition can be done correctly. We are using Scale-invariant feature transform (SIFT) which is the fastest and reliable algorithm for working security system process. It is also more accurate than any other descriptors and it is independent of rotation, luminance, and scale, so its acceptable level is higher than other algorithms. Also acceptable level can be adjustable according to company’s request. While the people registration to the system, SIFT algorithm gets their image as a grayscale and create a matrix according to a pattern of iris and face, then it makes features personally from a created matrix and transfers the features to the database. When the people define their identity on the system, the SIFT algorithm gets current user’s features and it searches that features exist in the database or not. If exist, login can be done correctly, but if not exist in the database, the user cannot access the document which includes high-level secret information.
+<p align="justify">We offer a high-level security system which is the Biometric based on Face and Iris Recognition for a company who want to save their information from hacker or information theft. The company should identify chosen workers to the security system according to document while using their iris and face pattern on the camera. After registration done, only chosen workers can access the high-level secret documents, if iris and face recognition can be done correctly. We are using Scale-invariant feature transform (SIFT) which is the fastest and reliable algorithm for working security system process. It is also more accurate than any other descriptors and it is independent of rotation, luminance, and scale, so its acceptable level is higher than other algorithms. Also acceptable level can be adjustable according to company’s request. While the people registration to the system, SIFT algorithm gets their image as a grayscale and create a matrix according to a pattern of iris and face, then it makes features personally from a created matrix and transfers the features to the database. When the people define their identity on the system, the SIFT algorithm gets current user’s features and it searches that features exist in the database or not. If exist, login can be done correctly, but if not exist in the database, the user cannot access the document which includes high-level secret information.</p>
 
-There are actors in the security system which are the worker and admin. Admin should identify worker to the system without any problem and worker should adjust position during interacting with the iris and face recognition on the camera for capturing best features. In addition, admin should update worker information on the database because some worker can wear a lens or worker can be injured in the face, so the admin should intervene to a situation with manually.
+<p align="justify">There are actors in the security system which are the worker and admin. Admin should identify worker to the system without any problem and worker should adjust position during interacting with the iris and face recognition on the camera for capturing best features. In addition, admin should update worker information on the database because some worker can wear a lens or worker can be injured in the face, so the admin should intervene to a situation with manually.</p>
 
 ### 1.3. Glossary
 <table>
@@ -96,7 +98,7 @@ There are actors in the security system which are the worker and admin. Admin sh
 </table>
 
 ### 1.4. References
-[1] Rouse, M. (2010, May). What is grayscale? – Definition from WhatIs.com. Retrieved December 03, 2017, from http://whatis.techtarget.com/definition/grayscale
+<p align="justify">[1] Rouse, M. (2010, May). What is grayscale? – Definition from WhatIs.com. Retrieved December 03, 2017, from http://whatis.techtarget.com/definition/grayscale</p>
 
 ### 1.5. OverView of Document
 This will be the content and organization of the rest of this document
@@ -124,45 +126,58 @@ This will be the content and organization of the rest of this document
 * · Chapter 3.5 will contain the Performance Requirements
 
 ## 2.0. Overall Description
+
 ### 2.1 System Environment
-This application is Iris and Face Recognition System as seems as Figure 1. Firstly, A person’s image should be provided using the camera. Then, camera transfers it to the Iris and Face Recognition System. Next, an image is preprocessed for features of face and iris. After that, they are compared with an image in the system database and matched. The System Admin can do add and delete operations in the database, can set appropriate match rate of accepting user and handle whole application.
+<p align="justify">This application is Iris and Face Recognition System as seems as Figure 1. Firstly, A person’s image should be provided using the camera. Then, camera transfers it to the Iris and Face Recognition System. Next, an image is preprocessed for features of face and iris. After that, they are compared with an image in the system database and matched. The System Admin can do add and delete operations in the database, can set appropriate match rate of accepting user and handle whole application.</p>
 <img src="https://i.hizliresim.com/ROjBGR.jpg">
 
                     Figure 1 System Environment Use Case
 ### 2.1.1 Development methodology
-While developing the project, we have decided to use Scrum which is an agile software development methodology. Scrum is part of the Agile movement. Agile is a response to the failure of the dominant software development project management and borrows many principles from lean manufacturing. In a scrum, it has a sprint which includes work to do in the project. It takes a while almost between 2 and 4 weeks. If you add work to the sprint, you can not remove that work from the sprint. The team who developed the project should have a daily meeting every morning which should be maximum 10-15 minutes. Scrum has three major roles which are a scrum master, project owner, and development team. Scrum master generally manages the development team, product owner delivers the requirements. A development team is the team of developers who work on the project together according to schedule. There are several advantages of Scrum, Firstly, sprint releases end of each sprint. The team does not have to act according to the product owner, the team identifies their priority. Delivery happens according to the velocity of the team and development tools work like cross-functional. The team should use burndown graphics at a project. The scrum board rebuilds while the beginning of each sprint. In addition, the scrum methodology is incremental and iterative, so we can change required changes at project according to customer feedback.
+<p align="justify">While developing the project, we have decided to use Scrum which is an agile software development methodology. Scrum is part of the Agile movement. Agile is a response to the failure of the dominant software development project management and borrows many principles from lean manufacturing. In a scrum, it has a sprint which includes work to do in the project. It takes a while almost between 2 and 4 weeks. If you add work to the sprint, you can not remove that work from the sprint. The team who developed the project should have a daily meeting every morning which should be maximum 10-15 minutes. Scrum has three major roles which are a scrum master, project owner, and development team. Scrum master generally manages the development team, product owner delivers the requirements. A development team is the team of developers who work on the project together according to schedule. There are several advantages of Scrum, Firstly, sprint releases end of each sprint. The team does not have to act according to the product owner, the team identifies their priority. Delivery happens according to the velocity of the team and development tools work like cross-functional. The team should use burndown graphics in a project. The scrum board rebuilds while the beginning of each sprint. In addition, the scrum methodology is incremental and iterative, so we can change required changes at project according to customer feedback.</p>
+
 ### 2.2 Functional Requirements Specification
-In this section, use cases are outlined for every single actor. System admin is the main actor and just one use case belongs to the user. Functional Requirements of Requirement Specification and this section are similar to each other.
+<p align="justify">In this section, use cases are outlined for every single actor. System admin is the main actor and just one use case belongs to the user. Functional Requirements of Requirement Specification and this section are similar to each other.</p>
+
 ### 2.3 User Interface Specification
-The framework holder is anticipated to be Windows proficient and to be able to utilize button, pull-down menus, and comparative devices. A window with graphical client interface will be utilized. To begin with, of all we have chosen to store the highlights of iris of the pictures of an eye of people and utilize those highlights for acknowledgment. In case the input image's highlights coordinate up with the already put away highlights in the database, at that point a message will be shown illuminating an effective acknowledgment along with the subtle elements of the comparing individual. This is a unique plan. In the planning stage of the Iris Acknowledgment framework, the layout of the required screen designs, report formats, and menu structures will be chosen on.
+<p align="justify">The framework holder is anticipated to be Windows proficient and to be able to utilize button, pull-down menus, and comparative devices. A window with graphical client interface will be utilized. To begin with, of all we have chosen to store the highlights of iris of the pictures of an eye of people and utilize those highlights for acknowledgment. In case the input image's highlights coordinate up with the already put away highlights in the database, at that point a message will be shown illuminating an effective acknowledgment along with the subtle elements of the comparing individual. This is a unique plan. In the planning stage of the Iris Acknowledgment framework, the layout of the required screen designs, report formats, and menu structures will be chosen on.</p>
+
 ### 2.4 Non-Functional Requirements
-In the Face and Iris Recognition system, the input is an image. The system will be implemented in MATLAB. MySQL database will be used. Windows operating system will execute the system.
+<p align="justify">In the Face and Iris Recognition system, the input is an image. The system will be implemented in MATLAB. MySQL database will be used. Windows operating system will execute the system.</p>
+
 ### Performance The System Requirements
 The system will accept or reject user in 4 seconds, after scanning.
+
 ## 3.0. Requirements Specification
+
 ### 3.1 External Interface Requirements
+
 ### 3.1.1. User Interfaces
 The user interface will run on Windows.
+
 ### 3.1.2. Hardware Interfaces
-The Face and Iris Recognition system require a camera. The camera requires necessary driver installed within the operating system. Also, it requires 1 USB port on the PC.
+<p align="justify">The Face and Iris Recognition system require a camera. The camera requires necessary driver installed within the operating system. Also, it requires 1 USB port on the PC.</p>
+
 ### 3.1.3. Software Interfaces
 There are no external software interface requirements.
+
 ### 3.1.4. Communication Interfaces
 There are no external communications interface requirements
 
 ## 3.2 Functional Requirements
 Use Case Diagram
-Use Case Diagram (UCD) for this project is shown in Figure 2. After some analysis of the system development process, The Use Case Diagram is created. This User Case Diagram can be modified during later parts of the project.
+<p align="justify">Use Case Diagram (UCD) for this project is shown in Figure 2. After some analysis of the system development process, The Use Case Diagram is created. This User Case Diagram can be modified during later parts of the project.</p>
 
 <img src="https://i.hizliresim.com/3pkP39.png">
 
 ### 3.2.1 Person Use Case
+
 ### Specification of actors
 In the analysis stage of the Face and Iris Recognition System development process, actors below are described so far.
 
 <img src="https://i.hizliresim.com/MajWbM.png">
 
 ### 3.2.2 Register Use Case
+
 ### Specification of Use Cases
 <img src="https://i.hizliresim.com/jQdjDW.png">
 
@@ -175,17 +190,21 @@ In the analysis stage of the Face and Iris Recognition System development proces
 <img src="https://resmim.net/f/m1KK2j.png" />
 
 ## 3.3 Detailed Non-Functional Requirements
-Features of the face and iris of the image will be stored in the database instead of the whole image because it will use less memory and processing will be fast.
+<p align="justify">Features of the face and iris of the image will be stored in the database instead of the whole image because it will use less memory and processing will be fast.</p>
+
 ### 3.3.1 Logical Structure of the Data
 
 <img src="https://resmim.net/f/j8gsBr.png" />
 
 ### 3.3.2 Security
-The computer that runs the program will have its own security. Only the System Admin will log in to the system with his/her username and password. The person whose face and the iris are recognized will access to view the output.
+<p align="justify">The computer that runs the program will have its own security. Only the System Admin will log in to the system with his/her username and password. The person whose face and the iris are recognized will access to view the output.</p>
+
 ### 3.3.3 Maintainability
 As a tool to obtain the ease of maintainability UML will be used in the development process.
+
 ### 3.3.4 Portability
 To ensure portability, the application will be developed in MATLAB language.
+
 ## 3.4 System Evolution
 The Face and Iris Recognition application are developed in MATLAB. The database we will use is MYSQL.
 
