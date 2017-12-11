@@ -147,6 +147,7 @@ This will be the content and organization of the rest of this document
 
 ### 2.1 System Environment
 <p align="justify">This application is Iris and Face Recognition System as seems as Figure 1. Firstly, A person’s image should be provided using the camera. Then, camera transfers it to the Iris and Face Recognition System. Next, an image is preprocessed for features of face and iris. After that, they are compared with an image in the system database and matched. The System Admin can do add and delete operations in the database, can set appropriate match rate of accepting user and handle whole application.</p>
+
 <img src="https://i.hizliresim.com/ROjBGR.jpg">
 
                     Figure 1 System Environment Use Case
