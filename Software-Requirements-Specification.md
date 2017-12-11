@@ -1,42 +1,58 @@
 ## Table of Contents
-###  1.Introduction 
-*  1.1 Purpose 
-*  1.2 Scope of Project 
-*  1.3 Glossary 
-*  1.4 References 
-*  1.5 Overview of Document 
-### 2.Overall Description 
-* 2.1 System Environment 
-* 2.1.1. Development Methodology 
-* 2.2 Functional Requirements Specification 
-* 2.3 User Specification
-* 2.4 Non-Functional Requirements 
-### 3. Requirement Specification 
+<ol>
+   <li>Introduction
+   <ul>
+   <li>1.1 Purpose</li>
+   <li>1.2 Scope of Project</li>
+   <li>1.3 Glossary</li>
+   <li>1.4 References</li>
+   <li>1.5 Overview of Document</li>
+   </ul>
+   </li>
+   <li>Overall Description
+   <ul>
+   <li>2.1 System Environment
+   <ul>
+   <li>2.1.1 Scope of Project</li></ul></li>
+   <li>2.2 Glossary</li>
+   <li>2.3 References</li>
+   <li>2.4 Overview of Document</li>
+   </ul>
+   </li>
+<li>Requirement Specification
+   <ul>
+   <li>3.1 External Interface Requirements
+   <ul>
+   <li>3.1.1 User Interfaces</li>
+   <li>3.1.2 Hardware Interfaces</li>
+   <li>3.1.3 Software Interfaces</li>
+   <li>3.1.4 Communication Interfaces</li></ul></li>
+   <li>3.2 Functional Requirements
+   <ul>
+   <li>3.2.1 Person Use Case</li>
+   <li>3.2.2 Register Use Case</li>
+   <li>3.2.3 Image Acquisition Use Case</li>
+   <li>3.2.4 System Login Use Case</li>
+   <li>3.2.5 Get Result Use Case</li>
+   <li>3.2.6 Update Person Use Case</li>
+   <li>3.2.7 Set Configurations Use Case</li></ul></li>
+   <li>3.3 Detailed Non-Functional Requirements
+   <ul>
+      <li>3.3.1 Logical Structure of Data</li>
+      <li>3.3.2 Security</li>
+      <li>3.3.3 Maintainability</li>
+      <li>3.3.4 Portability</li></ul></li>
+   <li>3.4 System Evolution</li>
+   <li>3.5 System Requirements</li>
+   </ol>
 
-   ### 3.1 External Interface Requirements 
-* 3.1.1. User Interfaces 
-* 3.1.2. Hardware Interfaces
-* 3.1.3. Software Interfaces 
-* 3.1.4. Communication Interfaces 
-    ### 3.2 Functional Requirements 
-* 3.2.1. Person Use Case 
-* 3.2.2. Register Use Case 
-* 3.2.3. Image Acquisition Use Case 
-* 3.2.4. System Login Use Case 
-* 3.2.5. Get Result Use Case 
-* 3.2.6. Update Person Use Case 
-* 3.2.7. Set Configurations Use Case 
-     ### 3.3 Detailed Non-Functional Requirements 
-* 3.3.1. Logical Structure of Data 
-* 3.3.2. Security 
-* 3.3.3. Maintainability 
-* 3.3.4. Portability 
-* 3.4 System Evolution 
-* 3.5 Performance Requirements 
-### List of Figures
-* Figure 1 System Environment Use Case 
-* Figure 2 Functional Requirements Use Case 
-* Figure 3 Logical Structure of Data 
+## List of Figures
+
+   <ul>
+   <li>Figure 1 System Environment Use Case</li>
+   <li>Figure 2 Functional Requirements Use Case</li>
+   <li>Figure 3 Logical Structure of Data</li></ul>
+
 ## 1.0. Introduction
 
 ### 1.1. Purpose
