@@ -137,7 +137,7 @@ In this section, use cases are outlined for every single actor. System admin is 
 The framework holder is anticipated to be Windows proficient and to be able to utilize button, pull-down menus, and comparative devices. A window with graphical client interface will be utilized. To begin with, of all we have chosen to store the highlights of iris of the pictures of an eye of people and utilize those highlights for acknowledgment. In case the input image's highlights coordinate up with the already put away highlights in the database, at that point a message will be shown illuminating an effective acknowledgment along with the subtle elements of the comparing individual. This is a unique plan. In the planning stage of the Iris Acknowledgment framework, the layout of the required screen designs, report formats, and menu structures will be chosen on.
 ### 2.4 Non-Functional Requirements
 In the Face and Iris Recognition system, the input is an image. The system will be implemented in MATLAB. MySQL database will be used. Windows operating system will execute the system.
-### PerfoThe system Requirements
+### Performance The System Requirements
 The system will accept or reject user in 4 seconds, after scanning.
 ## 3.0. Requirements Specification
 ### 3.1 External Interface Requirements
@@ -189,7 +189,7 @@ To ensure portability, the application will be developed in MATLAB language.
 ## 3.4 System Evolution
 The Face and Iris Recognition application are developed in MATLAB. The database we will use is MYSQL.
 
-## 3.5 Performance Requirement
+## 3.5 Performance Requirements
 Camera’s visual must run smoothly without any error and delay more than 4sec to get the image of the user. This requirement is depended on many aspects of the user pc. Minimum requirements for running FIRec are:
 1. GPU: Intel HD Graphics
 1. CPU: Intel Celeron
