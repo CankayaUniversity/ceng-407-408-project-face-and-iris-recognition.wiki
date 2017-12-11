@@ -188,31 +188,35 @@ Use Case Diagram
 
 <img src="https://i.hizliresim.com/3pkP39.png">
 
-### 3.2.1 Person Use Case
+### 3.2.1 Employee Use Case
 
 ### Specification of actors
 In the analysis stage of the Face and Iris Recognition System development process, actors below are described so far.
 
-<img src="https://i.hizliresim.com/ByjL2L.png">
+<img src="https://i.hizliresim.com/2EpJ6N.png">
+
+<img src="https://i.hizliresim.com/yzk0jM.png">
 
 ### 3.2.2 Register Use Case
 
 ### Specification of Use Cases
 
-### 3.2.3 Image Acquisition Use Case
-<img src="https://i.hizliresim.com/mJ06b2.png">
+<img src="https://i.hizliresim.com/9DjmaO.png">
 
-### 3.2.4 Systen Login Use Case
-<img src="https://i.hizliresim.com/2Ep1dO.png">
+### 3.2.3 Image Acquisition Use Case
+<img src="https://i.hizliresim.com/lbAO4l.png">
+
+### 3.2.4 System Login Use Case
+<img src="https://i.hizliresim.com/jQdyNG.png">
 
 ### 3.2.5 Get Result Use Case
-<img src="https://i.hizliresim.com/7yjgJr.png">
+<img src="https://i.hizliresim.com/Ayj1X7.png">
 
 ### 3.2.6 Update Person Use Case
-<img src="https://i.hizliresim.com/Ayj7MQ.png">
+<img src="https://i.hizliresim.com/5GjDEM.png">
 
 ### 3.2.7 Set Configurations Use Case
-<img src="https://i.hizliresim.com/GyjRAv.png">
+<img src="https://i.hizliresim.com/3pkEWO.png">
 
 ## 3.3 Detailed Non-Functional Requirements
 <p align="justify">Features of the face and iris of the image will be stored in the database instead of the whole image because it will use less memory and processing will be fast.</p>
