@@ -4,10 +4,13 @@ Tolga ÖZALP-201311042,
 Utku ÖZCAN-201311045,
 Edanaz PEKDEMİR-201311050
 
+Advisor: Yrd. Doç. Dr. Gül TOKDEMİR
+
+Co-Advisor: Doç. Dr. Reza ZARE HASSANPOUR
+
 ### Project Description
 <p align="justify">Biometrics is a process of recognizing an individual by using his/her unique characteristics. This project aims to identify an individual based on his/her face and iris. The system will perform biometric security check using biometric measurements. It will take the measurements of eye iris and face and will compare them to the entire database of registered individuals who are eligible to access a certain folder in the system.</p>
 
-* Home
 * Literature Review
 * Software Requirements Specifications
 * <a href="https://c1311045.wixsite.com/faceirisrecognition">Website</a> 
