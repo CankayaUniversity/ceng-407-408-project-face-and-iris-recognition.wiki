@@ -114,7 +114,7 @@
 </table>
 
 ### 1.4. References
-<p align="justify">[1] Rouse, M. (2010, May). What is grayscale? – Definition from WhatIs.com. Retrieved December 03, 2017, from http://whatis.techtarget.com/definition/grayscale</p>
+[1] Rouse, M. (2010, May). What is grayscale? – Definition from WhatIs.com. Retrieved December 03, 2017, from http://whatis.techtarget.com/definition/grayscale
 
 ### 1.5. OverView of Document
 This will be the content and organization of the rest of this document
