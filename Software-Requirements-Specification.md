@@ -186,7 +186,7 @@ There are no external communications interface requirements
 Use Case Diagram
 <p align="justify">Use Case Diagram (UCD) for this project is shown in Figure 2. After some analysis of the system development process, The Use Case Diagram is created. This User Case Diagram can be modified during later parts of the project.</p>
 
-<img src="https://i.hizliresim.com/YOoaW6.png">
+<img src="https://i.hizliresim.com/5Gj30q.png">
 
 ### 3.2.1 Employee Use Case
 
