@@ -14,3 +14,4 @@ Co-Advisor: Doç. Dr. Reza ZARE HASSANPOUR
 * <a href="https://c1311045.wixsite.com/faceirisrecognition">Website</a> 
 * Literature Review
 * Software Requirements Specifications
+* Software Design Document
