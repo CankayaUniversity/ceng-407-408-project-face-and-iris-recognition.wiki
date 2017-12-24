@@ -235,3 +235,40 @@ The remaining chapters and their contents are listed below.
 <p align="justify">In this project, image acquisition technique is used to create the face and iris detection in FIRec. Firstly, As seems at Figure 5, when employee stands his/her face in front of the camera, face image acquisition actualize thanks to Matlab, then face detection step is happening, then eventually, employee identity recognized.</p>
 
 <img src="https://i.hizliresim.com/rJlqDN.png">
+
+<p align="justify">In figure 6, when employee stand his/her eye in front of the camera, iris image acquisition actualize thanks to Matlab, then image of localization of the demarcated zones are identified, then we reached iris code of the employee end of the polar representation is converting to Gabor filters.</p>
+
+<img src="https://i.hizliresim.com/JOo5JY.png">
+
+<p align="justify">In figure 7, we draw an approach of the face recognition, In this system, among the many possible approaches, we have decided to use a combination of knowledge-based methods for face detection part and neural network approach for face & iris recognition part. The main reason for this selection is their smooth applicability and reliability issues [2].</p>
+
+<img src="https://i.hizliresim.com/2EXM3q.png">
+
+<p align="justify">In figure 8, we design a FIRec Algorithm for detection part. It reduces computational time for searching the whole image. While segmentation is applied, only segmented region is searched whether the segment includes any face, iris or not [2].</p>
+
+<img src="https://i.hizliresim.com/5G5A6R.png">
+
+<p align="justify">In figure 9, white balance of images differs due to change in lighting conditions of the environment while acquiring an image. This situation creates non-skin objects that belong to skin objects. Therefore, white balance of the acquired image should be corrected before segmenting it. Results of segmentation on original image and white balance corrected image [3].</p>
+
+<img src="https://i.hizliresim.com/1GQ9OA.png">
+
+In figure 10, After face cover corner points are calculated, face image can be extracted [4]
+
+<img src="https://i.hizliresim.com/Gy8qOZ.png">
+
+<p align="justify">In figure 11, a modified face image which is obtained in the Face recognition system, should be classified to identify the person in the database. Face recognition part is composed of preprocessing face image, vectorizing image matrix, database generation, and then classification.</p>
+
+<img src="https://i.hizliresim.com/2EXMVA.png">
+
+<p align="justify">In figure 12 and figure 13, Finally, face detection and recognition parts are merged to implement face recognition system. The system can also handle more than one faces in the acquired image. Code is generated on MATLAB environment [2].</p>
+
+<img src="https://i.hizliresim.com/9DJ6B5.png">
+
+<img src="https://i.hizliresim.com/JOo5gQ.png">
+
+# 5. REFERENCES
+
+1. What is Agile? What is Scrum? (2017, August 01). Retrieved December 15, 2017, from https://www.cprime.com/resources/what-is-agile-what-is-scrum/
+1. Gürel, C. and Erden, A. (2013). Face Detection. [online] Research Gate. Available at: https://www.researchgate.net/publication/262875649_Design_of_a_Face_Recognition_System [Accessed 23 Dec. 2017].
+1. P. Peer, J. Kovac, and F. Solina, 2003, “Robust Human Face Detection in Complicated Color Images”, Proc. 2010 The 2nd IEEE International Conference on Information Management and Engineering (ICIME), pp. 218 – 221, Chengdu, China.
+1. C. Gürel, 2011, “Development of A Face Recognition System”, M.S. Thesis in Mechatronics Engineering, Atılım University, Ankara, Turkey.
