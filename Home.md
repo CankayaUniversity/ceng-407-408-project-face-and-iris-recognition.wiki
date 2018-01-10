@@ -15,3 +15,4 @@ Co-Advisor: Doç. Dr. Reza ZARE HASSANPOUR
 * Literature Review
 * Software Requirements Specifications
 * Software Design Document
+* Project Report
