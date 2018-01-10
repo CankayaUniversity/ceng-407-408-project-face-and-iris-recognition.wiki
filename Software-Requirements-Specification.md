@@ -13,7 +13,7 @@
    <ul>
    <li>2.1 System Environment
    <ul>
-   <li>2.1.1 Scope of Project</li></ul></li>
+   <li>2.1.1 Development Methodology</li></ul></li>
    <li>2.2 Glossary</li>
    <li>2.3 References</li>
    <li>2.4 Overview of Document</li>
