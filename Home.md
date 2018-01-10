@@ -15,4 +15,4 @@ Co-Advisor: Doç. Dr. Reza ZARE HASSANPOUR
 * Literature Review
 * Software Requirements Specifications
 * Software Design Document
-* Project Report <a href="https://github.com/CankayaUniversity/ceng-407-408-project-face-and-iris-recognition/blob/master/Project-Report-Face%26Iris%20Recognition.pdf"/>
+* <a href="https://github.com/CankayaUniversity/ceng-407-408-project-face-and-iris-recognition/blob/master/Project-Report-Face%26Iris%20Recognition.pdf">Project Report </a>
