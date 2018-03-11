@@ -286,6 +286,9 @@ To ensure portability, the application will be developed in MATLAB language.
 **3-) Approach Based On Active Contour**
 <p align="justify">The active contour [9] is one of the methods, which has been used extensively in recent years for segmentation of images. Active contour is a two-dimensional curve in the image space whose deformation is based on energy minimization. In this method, first, a primary contour is defined close to the edge of the object in mind and then, in order to detect the edge, an energy function is specified for contour deformation. Finally, by minimizing the specified energy through various arithmetic techniques, the edge detection and segmentation process is completed.</p>
 
+<img src="https://i.hizliresim.com/76ZNmY.png">
+
+
 ## 3.5 Performance Requirements
 Camera’s visual must run smoothly without any error and delay more than 4sec to get the image of the user. This requirement is depended on many aspects of the user pc. Minimum requirements for running FIRec are:
 1. GPU: Intel HD Graphics
