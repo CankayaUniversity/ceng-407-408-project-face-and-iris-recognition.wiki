@@ -249,19 +249,19 @@ To ensure portability, the application will be developed in MATLAB language.
 <p>Classifiers</p>
 <p align="justify">According to Jain, Duin and Mao [2], there are three concepts that are key in building a classifier - similarity, probability and decision boundaries. We will present the classifiers from that point of view.</p>
 1. Similarity
-<p justify="align">This approach is intuitive and simple. Patterns that are similar should belong to the same class. This approach have been used in the face recognition algorithms implemented later.</p>
+<p align="justify">This approach is intuitive and simple. Patterns that are similar should belong to the same class. This approach have been used in the face recognition algorithms implemented later.</p>
 2. Probability
-<p justify="align">Some classifiers are build based on a probabilistic approach. Bayes decision rule is often used. The rule can be modified to take into account different factors that could lead to miss-classification.</p>
+<p align="justify">Some classifiers are build based on a probabilistic approach. Bayes decision rule is often used. The rule can be modified to take into account different factors that could lead to miss-classification.</p>
 3. Decision boundaries
-<p justify="align">This approach can become equivalent to a Bayesian classifier. It depends on the chosen metric. The main idea behind this approach is to minimize a criterion (a measurement of error) between the candidate pattern and the testing patterns. One example is the Fisher’s Linear Discriminant (often FLD and LDA are used interchangeably). It’s closely related to PCA.</p>
+<p align="justify">This approach can become equivalent to a Bayesian classifier. It depends on the chosen metric. The main idea behind this approach is to minimize a criterion (a measurement of error) between the candidate pattern and the testing patterns. One example is the Fisher’s Linear Discriminant (often FLD and LDA are used interchangeably). It’s closely related to PCA.</p>
 
 ### 3.4.2 Iris Recognition System
 <p>A typical iris recognition system involves following steps:</p>
 <img src="https://i.hizliresim.com/VrR0Rj.png">
 
-<p justify="align">1-) The first step, image acquisition deals with capturing a sequence of iris images from the subject using cameras and sensors. These images should clearly show the entire eye especially iris and pupil part, and then some preprocessing operation may be applied to enhance the quality of image e.g. histogram equalization, filtering noise removal etc.</p>
+<p align="justify">1-) The first step, image acquisition deals with capturing a sequence of iris images from the subject using cameras and sensors. These images should clearly show the entire eye especially iris and pupil part, and then some preprocessing operation may be applied to enhance the quality of image e.g. histogram equalization, filtering noise removal etc.</p>
 
-<p justify="align">2-) The second step of iris recognition is to isolate the iris portion from the eye image, called segmentation. It is a technique required to isolate and exclude the artifacts as well as locating the circular iris region. The inner and the outer boundaries of the iris are calculated. Segmentation of iris depends on the quality of the eye images.</p>
+<p align="justify">2-) The second step of iris recognition is to isolate the iris portion from the eye image, called segmentation. It is a technique required to isolate and exclude the artifacts as well as locating the circular iris region. The inner and the outer boundaries of the iris are calculated. Segmentation of iris depends on the quality of the eye images.</p>
 
 
 ## 3.5 Performance Requirements
