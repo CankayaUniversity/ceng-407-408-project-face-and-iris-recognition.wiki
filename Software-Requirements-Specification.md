@@ -263,7 +263,7 @@ To ensure portability, the application will be developed in MATLAB language.
 
 <p align="justify">2-) The second step of iris recognition is to isolate the iris portion from the eye image, called segmentation. It is a technique required to isolate and exclude the artifacts as well as locating the circular iris region. The inner and the outer boundaries of the iris are calculated. Segmentation of iris depends on the quality of the eye images.</p>
 
-Hough Transform
+**Hough Transform**
 
 <p align="justify">Hough transform is a standard image analysis tool for finding curves that can be defined in a parametrical form such as lines, polynomials, and circles. The recognition of a global pattern is achieved using the local patterns. For instance, recognition of a circle can be achieved by considering the strong edges in an image as the local patterns and searching for the maximum value of a circular Hough transform.</p>
 <p align="justify">We can implement this method in MATLAB® by first employing Canny edge detection to generate an edge map. Gradients were biased in the vertical direction for the outer iris/sclera boundary, as suggested by Wildes et al. [3]. Vertical and horizontal gradients were weighted equally for the inner iris/pupil boundary.</p>
@@ -271,6 +271,9 @@ Hough Transform
 <p align="justify">The range of radius values to search for was set manually, depending on the database used. For the CASIA database, values of the iris radius range from 90 to 150 pixels, while the pupil radius ranges from 28 to 75 pixels. In order to make the circle detection process more efficient and accurate, the Hough transform for the iris/sclera boundary was performed first, then the Hough transform for the iris/pupil boundary was performed within the iris region, instead of the whole eye region, since the pupil is always within the iris region.</p>
 
 <img src="https://i.hizliresim.com/vj7brR.png">
+
+<p align="justify">3-) In third step segmented iris is normalized. The normalization process will produce iris regions, which have the same constant dimensions so that two images of the same iris under different conditions will have characteristic features at the same spatial location. In order to provide accurate recognition of individuals, the most discriminating information present in an iris pattern must be extracted in the fourth step. </p>
+<p align="justify">4-) Only the significant features of the iris must be encoded so that comparisons between templates can be made. This paper mainly studies of different feature extraction algorithms available. Once the features of iris are extracted we are required to match the iris template with the available in the database. Most of the authors have calculated Hamming distance [4, 5] between two iris template. The Hamming distance algorithm employed also incorporates noise masking so that only significant bits are used in calculating the Hamming distance between two iris templates.</p>
 
 ## 3.5 Performance Requirements
 Camera’s visual must run smoothly without any error and delay more than 4sec to get the image of the user. This requirement is depended on many aspects of the user pc. Minimum requirements for running FIRec are:
