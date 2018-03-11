@@ -255,6 +255,14 @@ To ensure portability, the application will be developed in MATLAB language.
 3. Decision boundaries
 <p justify="align">This approach can become equivalent to a Bayesian classifier. It depends on the chosen metric. The main idea behind this approach is to minimize a criterion (a measurement of error) between the candidate pattern and the testing patterns. One example is the Fisher’s Linear Discriminant (often FLD and LDA are used interchangeably). It’s closely related to PCA.</p>
 
+### 3.4.2 Iris Recognition System
+<p>A typical iris recognition system involves following steps:</p>
+<img src="https://i.hizliresim.com/VrR0Rj.png">
+
+<p justify="align">1-) The first step, image acquisition deals with capturing a sequence of iris images from the subject using cameras and sensors. These images should clearly show the entire eye especially iris and pupil part, and then some preprocessing operation may be applied to enhance the quality of image e.g. histogram equalization, filtering noise removal etc.</p>
+
+<p justify="align">2-) The second step of iris recognition is to isolate the iris portion from the eye image, called segmentation. It is a technique required to isolate and exclude the artifacts as well as locating the circular iris region. The inner and the outer boundaries of the iris are calculated. Segmentation of iris depends on the quality of the eye images.</p>
+
 
 ## 3.5 Performance Requirements
 Camera’s visual must run smoothly without any error and delay more than 4sec to get the image of the user. This requirement is depended on many aspects of the user pc. Minimum requirements for running FIRec are:
