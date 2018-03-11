@@ -240,7 +240,7 @@ As a tool to obtain the ease of maintainability UML will be used in the developm
 To ensure portability, the application will be developed in MATLAB language.
 
 ## 3.4 System Evolution
-The Face and Iris Recognition application are developed in MATLAB. The database we will use is MYSQL.
+<p align="justify">The Face and Iris Recognition application are developed in MATLAB. We are using MySQL as a database for storing features of employees. In the future, we can robust the algorithm to provide more accurate and consistent match-making recognition system. Also, we will reduce face and iris recognition time under the 4 sec. FIRec system is available on the laptop which has an internal camera, but we will think to achieve to carry FIRec system on the smartphone platform because the smartphone is more portable than a laptop and the employee maybe wants to reach the secret document urgently and inconspicuously. FIRec system can be used for healthcare areas like tracking patient registration, treatment in different departments, repetitive treatment, checkup arrangement & scheduling, health insurance cards and ambulance treatment document. Also, we are thinking to use FIRec system at bank ATMs and immigration system terminals for avoiding information theft and reducing crime rate for public safety.</p>
 
 ## 3.5 Performance Requirements
 Camera’s visual must run smoothly without any error and delay more than 4sec to get the image of the user. This requirement is depended on many aspects of the user pc. Minimum requirements for running FIRec are:
