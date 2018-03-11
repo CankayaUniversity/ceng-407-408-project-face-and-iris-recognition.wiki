@@ -299,4 +299,14 @@ Camera’s visual must run smoothly without any error and delay more than 4sec t
 1. Operating system: Windows XP or better
 
 ## 4.0 References
-[1] What is Agile? What is Scrum? (2017, August 01). Retrieved December 10, 2017, from https://www.cprime.com/resources/what-is-agile-what-is-scrum/
+1. What is Agile? What is Scrum? (2017, August 01). Retrieved December 10, 2017, from https://www.cprime.com/resources/what-is-agile-what-is-scrum/
+1. A. Jain, R. Duin, and J. Mao. Statistical pattern recognition: A review.
+1. IEEE Transactions on Pattern Analysis and Machine Intelli-
+1. gence, 22(1):4–37, January 2000.
+1. L. Ma, Y. Wang, and D. Zhang, “Efficient iris recognition by characterizing key local variations,” IEEE Transactions on Image Processing, vol. 13, no. 6, pp. 739–750, June 2004.
+1. A. K. Jain, R. Bolle, and S. Pankanti, Personal Identification in networked society, 2nd edition. Kluwer Academic Publisher, E.U.A., 1999.
+1. A. K. Jain, A.Ross, and S. Prabhakar, “An introduction to biometric recognition,” IEEE Transactions on Circuits and Systems for Video Technology, vol. 14, no. 1, pp. 4–19, January 2004.
+1. Daugman J, “How iris recognition works”, IEEE Transactions CSV, Vol.14, No.1, pp. 21-30, 2004. 
+1. J. Daugman, “High Confidence Visual Recognition by a test of Statistical Independence”, IEEE Trans. Pattern Analysis and Machine Intelligence, Vol. 15, No.11, pp.1148-1161,1993. 
+1. Ya-Ping Huang, Si-Wei Luo, En- Yi Chen, “An efficient iris recognition system”, International Conference on Machine Learning and Cybernetics, pp. 450-454, 2002. 
+1. Seyyed Mohammad Sadegh Moosavi “A Novel Iris Recognition System Based on Active Contour”, Iranian Conference of Biomedical Engineering (ICBME2010), 3-4 November 2010.
