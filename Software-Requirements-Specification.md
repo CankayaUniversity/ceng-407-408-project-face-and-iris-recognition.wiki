@@ -263,6 +263,12 @@ To ensure portability, the application will be developed in MATLAB language.
 
 <p align="justify">2-) The second step of iris recognition is to isolate the iris portion from the eye image, called segmentation. It is a technique required to isolate and exclude the artifacts as well as locating the circular iris region. The inner and the outer boundaries of the iris are calculated. Segmentation of iris depends on the quality of the eye images.</p>
 
+Hough Transform
+
+<p align="justify">Hough transform is a standard image analysis tool for finding curves that can be defined in a parametrical form such as lines, polynomials, and circles. The recognition of a global pattern is achieved using the local patterns. For instance, recognition of a circle can be achieved by considering the strong edges in an image as the local patterns and searching for the maximum value of a circular Hough transform.</p>
+<p align="justify">We can implement this method in MATLAB® by first employing Canny edge detection to generate an edge map. Gradients were biased in the vertical direction for the outer iris/sclera boundary, as suggested by Wildes et al. [3]. Vertical and horizontal gradients were weighted equally for the inner iris/pupil boundary.</p>
+
+<p align="justify">The range of radius values to search for was set manually, depending on the database used. For the CASIA database, values of the iris radius range from 90 to 150 pixels, while the pupil radius ranges from 28 to 75 pixels. In order to make the circle detection process more efficient and accurate, the Hough transform for the iris/sclera boundary was performed first, then the Hough transform for the iris/pupil boundary was performed within the iris region, instead of the whole eye region, since the pupil is always within the iris region.</p>
 
 ## 3.5 Performance Requirements
 Camera’s visual must run smoothly without any error and delay more than 4sec to get the image of the user. This requirement is depended on many aspects of the user pc. Minimum requirements for running FIRec are:
