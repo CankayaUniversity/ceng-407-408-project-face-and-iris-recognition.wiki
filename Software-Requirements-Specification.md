@@ -42,7 +42,12 @@
       <li>3.3.2 Security</li>
       <li>3.3.3 Maintainability</li>
       <li>3.3.4 Portability</li></ul></li>
-   <li>3.4 System Evolution</li>
+   <li>3.4 System Evolution
+<ul>
+<li>3.4.1 Face Classification</li>
+<li>3.4.2 Iris Recognition System</li>
+<li>3.4.3 Iris Methods</li></ul>
+</li>
    <li>3.5 System Requirements</li></ul>
 <li>References</li>
    </ol>
