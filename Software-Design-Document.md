@@ -242,6 +242,10 @@ The remaining chapters and their contents are listed below.
 
 <p align="justify">In figure 7, we draw an approach of the face recognition, In this system, among the many possible approaches, we have decided to use a combination of knowledge-based methods for face detection part and neural network approach for face & iris recognition part. The main reason for this selection is their smooth applicability and reliability issues [2].</p>
 
+<p>Pixel-based skin color segmentation is very sensible to the ambient effect such as difference of illumination. The technique used to here is based on the Gaussian Mixture Model (GMM).
+Morphological operations copes with tools for taking out image fragments that are utility in the representation and description of form. The containment of morphological reconstruction for both binary and gray-scale images made it possible to improve more complex and helpful morphological algorithms than before.
+</p>
+
 <img src="https://i.hizliresim.com/2EXM3q.png">
 
 <p align="justify">In figure 8, we design a FIRec Algorithm for detection part. It reduces computational time for searching the whole image. While segmentation is applied, only segmented region is searched whether the segment includes any face, iris or not [2].</p>
