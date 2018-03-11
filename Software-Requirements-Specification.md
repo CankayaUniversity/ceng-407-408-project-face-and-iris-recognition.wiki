@@ -242,6 +242,20 @@ To ensure portability, the application will be developed in MATLAB language.
 ## 3.4 System Evolution
 <p align="justify">The Face and Iris Recognition application are developed in MATLAB. We are using MySQL as a database for storing features of employees. In the future, we can robust the algorithm to provide more accurate and consistent match-making recognition system. Also, we will reduce face and iris recognition time under the 4 sec. FIRec system is available on the laptop which has an internal camera, but we will think to achieve to carry FIRec system on the smartphone platform because the smartphone is more portable than a laptop and the employee maybe wants to reach the secret document urgently and inconspicuously. FIRec system can be used for healthcare areas like tracking patient registration, treatment in different departments, repetitive treatment, checkup arrangement & scheduling, health insurance cards and ambulance treatment document. Also, we are thinking to use FIRec system at bank ATMs and immigration system terminals for avoiding information theft and reducing crime rate for public safety.</p>
 
+### 3.4.1 Face Classification
+
+<p align="justify">Once the features are extracted and selected, the next step is to classify the image. Appearance-based face recognition algorithms use a wide variety of classification methods. Sometimes two or more classifiers are combined to achieve better results.</p>
+<p align="justify">Classification algorithms usually involve some learning - supervised, unsupervised or semi-supervised. Unsupervised learning is the most difficult approach, as there are no tagged examples. However, many face recognition applications include a tagged set of subjects.</p>
+<p>Classifiers</p>
+<p align="justify">According to Jain, Duin and Mao [2], there are three concepts that are key in building a classifier - similarity, probability and decision boundaries. We will present the classifiers from that point of view.</p>
+1. Similarity
+<p justify="align">This approach is intuitive and simple. Patterns that are similar should belong to the same class. This approach have been used in the face recognition algorithms implemented later.</p>
+2. Probability
+<p justify="align">Some classifiers are build based on a probabilistic approach. Bayes decision rule is often used. The rule can be modified to take into account different factors that could lead to miss-classification.</p>
+3. Decision boundaries
+<p justify="align">This approach can become equivalent to a Bayesian classifier. It depends on the chosen metric. The main idea behind this approach is to minimize a criterion (a measurement of error) between the candidate pattern and the testing patterns. One example is the Fisher’s Linear Discriminant (often FLD and LDA are used interchangeably). It’s closely related to PCA.</p>
+
+
 ## 3.5 Performance Requirements
 Camera’s visual must run smoothly without any error and delay more than 4sec to get the image of the user. This requirement is depended on many aspects of the user pc. Minimum requirements for running FIRec are:
 1. GPU: Intel HD Graphics
