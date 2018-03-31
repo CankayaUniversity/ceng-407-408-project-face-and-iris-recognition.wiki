@@ -71,7 +71,7 @@ Table of Contents
  
 # 1.	INTRODUCTION
 ## 1.1	Version Control
-<img src="https://i.hizliresim.com/jyOoVG.png">
+<img src="https://i.hizliresim.com/JQJvjE.jpg">
 
 ## 1.2	Overview
 <p align="justify">The use case of Biometric Identification based on Face and Iris Recognition’s system employees namely workers, and also the FIRec system has a employees’ face and iris features and admin which had been determined in SRS document will be tested.</p>
@@ -181,126 +181,43 @@ After giving image to iris recognition system, it will verify or reject the imag
 # 6.	Detailed Test Cases
 ## 6.1	MM_REG_BTN.01
 
-TC_ID	  MM_REG_BTN.01
-Purpose	Starts register page correctly.
-Requirements	
-Priority	Low
-Estimated Time Needed	30 Sec.
-Dependency	The program is executed.
-Setup	The program should install on the computer.
-Procedure	[A01] Select “Register” button from main menu.
-	[V01] Register page will be displayed on the screen.
-Cleanup	Go back to previous page.
-
 6.2	MM_VER_BTN.01
-
-TC_ID	MM_VER_BTN.01
-Purpose	Starts verify system.
-Requirements	
-Priority	High
-Estimated Time Needed	30 Sec.
-Dependency	The program is executed.
-Setup	The program should install on the computer.
-Procedure	[A01] Select “Verify” button from the main menu.
-	[V01] Verify process will be started.
-Cleanup	Go back to previous page.
- 
 
 6.3	MM_ADLG.01
 
-TC_ID	MM_ADLG.01
-Purpose	Enter a valid password.
-Requirements	
-Priority	High
-Estimated Time Needed	2 Minutes
-Dependency	-
-Setup	An admin user should be created.
-Procedure	[A01] Go to login page.
-	[A02] Enter the valid password for the admin.
-	[A03] Click on the “Login” button.
-	[V01] Observe that the login is successful and the admin page appears.
-Cleanup	Exit
- 
-
 6.4	MM_ADLG.02
 
-TC_ID	 MM_ADLG.02
-Purpose	Enter an invalid password.
-Requirements	
-Priority	High
-Estimated Time Needed	2 Minutes
-Dependency	-
-Setup	An admin user should be created.
-Procedure	[A01] Go to login page.
-	[A02] Enter the invalid password for the admin.
-	[A03] Click on the “Login” button.
-	[V01] Observe that “Password is invalid” error message is displayed.
-Cleanup	Close admin page.
 6.5	AD_UPD_BTN.01
-
-TC_ID	AD_UPD_BTN.01
-Purpose	Dislpay update page.
-Requirements	
-Priority	Medium.
-Estimated Time Needed	1 Minutes
-Dependency	Admin should login the system.
-Setup	An admin user should be created.
-Procedure	[A01] Select “Update” button in the admin menu.
-	[V01] Update page will be displayed.
-Cleanup	-
- 
 
 6.6	AD_APP_BTN.01
 
-TC_ID	AD_APP_BTN.01
-Purpose	Display approve page.
-Requirements	
-Priority	High
-Estimated Time Needed	2 Minutes
-Dependency	Admin should login the system.
-Setup	An admin and employee user should be created.
-Procedure	[A01] Select “Approve” button in the admin menu.
-	[V01] Approve page will be displayed.
-	
-Cleanup	-
 6.7	AD_UP_EMP_BTN.01
-
-TC_ID	AD_UP_EMP_BTN.01
-Purpose	Display update employee page
-Requirements	
-Priority	Medium
-Estimated Time Needed	2 Minutes
-Dependency	Admin should login the system.
-Setup	An admin and employee user should be created.
-Procedure	[A01] Select “Update an employee” button in the admin menu.
-	[V01] Update an employee page will be displayed.
-	
-Cleanup	-
- 
 
 6.8	AD_DEL_EMP_BTN.01
 
-TC_ID	AD_DEL_EMP_BTN.01
-Purpose	Display delete employee page
-Requirements	
-Priority	Medium.
-Estimated Time Needed	2 Minutes
-Dependency	Admin should login the system.
-Setup	An admin and employee user should be created.
-Procedure	[A01] Select “Delete” button in the admin menu.
-	[V01] Delete page will be displayed.
-Cleanup	Close options menu.
-6.9	GUI.DINS_BTN.01
+6.9	AD_MATCH_RATE_BTN.01
 
-TC_ID	GUI.DINS_BTN.01
-Purpose	Display the instruction panel.
-Requirements	3.2.2
-Priority	Low
-Estimated Time Needed	2 Minutes
-Dependency	Battlefield mode should be started.
-Setup	The simulation should be started and instruction panel is scripted.
-Procedure	[A01] Select “Options” button.
-	[A02] Select “Display Instruction” button.
-	[V01] Instruction panel occurs in the screen.
-Cleanup	Go back to previous page.
+6.10	  P_REG.01
+
+6.11	  P_UPD.01
+
+6.12	 P_APP.01
+
+6.13	P_APP.02
+
+6.14	  P_UPD_EMP.01
+
+6.15	  P_DLT.01
+
+6.16	F_REC.01
+
+6.17	F_REC.02
+
+6.18	I_REC.01
+
+6.19	I_REC.02
+
+
+
+
 
