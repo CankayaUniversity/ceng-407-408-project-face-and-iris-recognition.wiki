@@ -20,10 +20,11 @@ Table of Contents
 <ul>
 <li>5.1.1	Subfeatures to be tested
 <ul>	
-<li>5.1.1.1	Main Menu</li>	
+<li>5.1.1.1	Main Menu	
+<ul>
 <li>5.1.1.1.1	Register Button	</li>
 <li>5.1.1.1.2	Verify Button</li>	
-<li>5.1.1.1.3  Admin Login Button	</li></ul></li></ul></li></ul></li>
+<li>5.1.1.1.3  Admin Login Button	</li></ul></li></ul></li></ul></li></ul></li>
 5.1.1.2	Admin Menu	
 5.1.1.2.1  Update Button	
 5.1.1.2.2  Approve Button	
