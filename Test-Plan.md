@@ -1,100 +1,77 @@
-
-
-
-
-
- 
-
-ÇANKAYA UNIVERSITY FACULTY OF ENGINEERING
-COMPUTER ENGINEERING DEPARTMENT
-
-Test Plan, Test Design Specifications and Test Cases
-Version 1
-
-
-CENG 408
-Innovative System Design and Development II
-
-Biometric Identification based on Face and Iris Recognition
-
-
-Tolga ÖZALP 201311042
-Utku ÖZCAN 201311045
-Edanaz PEKDEMİR 201311050
-
-Advisor: Yrd.Doç.Dr. Gül TOKDEMİR Co-Advisor: Doç.Dr. Reza ZARE HASSANPOUR
- 
- 
+  
 Table of Contents
-ÇANKAYA UNIVERSITY FACULTY OF ENGINEERING	1
-1.	INTRODUCTION	3
-1.1	Version Control	3
-1.2	Overview	3
-1.3	Scope	3
-1.4	Terminology	3
-2.	FEATURES TO BE TESTED	3
-2.1	Graphical User Interface (GUI)	3
-3.	ITEM PASS/FAIL CRITERIA	3
-3.1	Exit Criteria	3
-4.	REFERENCES	4
-5.	TEST DESIGN SPECIFICATIONS	3
-5.1	Graphical User Interface (GUI)	3
-5.1.1	Subfeatures to be tested	3
-5.1.1.1	Main Menu	3
-5.1.1.1.1	Register Button	3
-5.1.1.1.2	Verify Button	3
-5.1.1.1.3  Admin Login Button	3
-5.1.1.2	Admin Menu	3
-5.1.1.2.1  Update Button	3
-5.1.1.2.2  Approve Button	3
-5.1.1.2.3 Update an Employee Button	4
-5.2	Pages	6
-5.2.1	Subfeatures to be tested	6
-5.2.1.1	Register Page	6
-5.2.1.2	Update Page	6
-5.2.1.3	Update an employee	6
-5.2.1.4	Delete an employee	6
-5.2.1.5	Approve  Page	6
-P_APP.02	7
-5.3	Face and Iris Recognition System	7
-5.3.1	Subfeatures to be tested	7
-5.3.1.1	Face Recognition System	7
-5.3.1.2	Iris Recognition System	7
-6.	Detailed Test Cases	9
-6.1	MM_REG_BTN.01	9
-6.2	MM_VER_BTN.01	9
-6.3	MM_ADLG.01	10
-6.4	MM_ADLG.02	11
-6.5	AD_UPD_BTN.01	11
-6.6	GUI.P_BTN.01	12
-6.7	GUI.CNT_BTN.01	12
-6.8	GUI.CVS_BTN.01	13
-6.9	GUI.DINS_BTN.01	13
-6.10	GUI.SST.01	14
-6.11	GUI.SST.02	14
-6.12	GUI.DS_PNL.01	15
-6.13	GUI.DS_PNL.02	15
-6.14	GUI.SBS.01	16
-6.15	GUI.OP.01	16
-6.16	GUI.IP.01	17
-6.17	GUI.ADC_ADDQ.01	17
-6.18	GUI.ADC_ADDQ.02	18
-6.19	GUI.ADC_ADDQ.03	18
-6.20	GUI.ADC_DELQ.01	19
-6.21	GUI.ADC_DELQ.02	19
-6.22	GUI.ADC_UPDQ.01	20
-6.23	TM.AV.01	20
-6.24	TM.AV.02	21
-6.25	TM.TQ.01	21
-6.26	TM.TQ.02	22
-6.27	TM.TQ.03	22
-6.28	TM.APRAC.01	23
-6.29	TM.INTWS.01	23
-6.30	TM.INTWS.02	24
-6.31	BM.ES.01	24
-6.34	BM.ES.03	25
-6.36	BM.ES.05	26
-6.38	BM.ES.07	27
+<ol>
+<li>INTRODUCTION 
+<ul>
+<li>1.1	Version Control	</li>
+<li>1.2	Overview	</li>
+<li>1.3	Scope	</li>
+<li>1.4	Terminology	</li></ul></li>
+<li>2.	FEATURES TO BE TESTED	
+<ul>
+<li>2.1	Graphical User Interface (GUI)	</li></ul></li>
+<li>3.	ITEM PASS/FAIL CRITERIA	
+<ul>
+<li>3.1	Exit Criteria	</li></ul></li>
+4.	REFERENCES	
+5.	TEST DESIGN SPECIFICATIONS	
+5.1	Graphical User Interface (GUI)	
+5.1.1	Subfeatures to be tested	
+5.1.1.1	Main Menu	
+5.1.1.1.1	Register Button	
+5.1.1.1.2	Verify Button	
+5.1.1.1.3  Admin Login Button	
+5.1.1.2	Admin Menu	
+5.1.1.2.1  Update Button	
+5.1.1.2.2  Approve Button	
+5.1.1.2.3 Update an Employee Button	
+5.2	Pages	
+5.2.1	Subfeatures to be tested	
+5.2.1.1	Register Page	
+5.2.1.2	Update Page	
+5.2.1.3	Update an employee	
+5.2.1.4	Delete an employee	
+5.2.1.5	Approve  Page	
+P_APP.02	
+5.3	Face and Iris Recognition System	
+5.3.1	Subfeatures to be tested	
+5.3.1.1	Face Recognition System	
+5.3.1.2	Iris Recognition System	
+6.	Detailed Test Cases	
+6.1	MM_REG_BTN.01	
+6.2	MM_VER_BTN.01	
+6.3	MM_ADLG.01	
+6.4	MM_ADLG.02	
+6.5	AD_UPD_BTN.01	
+6.6	GUI.P_BTN.01	
+6.7	GUI.CNT_BTN.01	
+6.8	GUI.CVS_BTN.01	
+6.9	GUI.DINS_BTN.01	
+6.10	GUI.SST.01	
+6.11	GUI.SST.02	
+6.12	GUI.DS_PNL.01	
+6.13	GUI.DS_PNL.02	
+6.14	GUI.SBS.01	
+6.15	GUI.OP.01	
+6.16	GUI.IP.01	
+6.17	GUI.ADC_ADDQ.01	
+6.18	GUI.ADC_ADDQ.02	
+6.19	GUI.ADC_ADDQ.03	
+6.20	GUI.ADC_DELQ.01	
+6.21	GUI.ADC_DELQ.02	
+6.22	GUI.ADC_UPDQ.01	
+6.23	TM.AV.01	
+6.24	TM.AV.02	
+6.25	TM.TQ.01	
+6.26	TM.TQ.02	
+6.27	TM.TQ.03	
+6.28	TM.APRAC.01	
+6.29	TM.INTWS.01	
+6.30	TM.INTWS.02	
+6.31	BM.ES.01	
+6.34	BM.ES.03	
+6.36	BM.ES.05	
+6.38	BM.ES.07	
 
  
 1.	INTRODUCTION
