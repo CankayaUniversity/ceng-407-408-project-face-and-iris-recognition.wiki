@@ -71,7 +71,7 @@ Table of Contents
  
 # 1.	INTRODUCTION
 ## 1.1	Version Control
-<img src="https://i.hizliresim.com/JQJvjE.jpg">
+<a href="https://resimyukle.xyz/resim/RbAG9B"><img src="https://i.resimyukle.xyz/RbAG9B.png" /></a>
 
 ## 1.2	Overview
 <p align="justify">The use case of Biometric Identification based on Face and Iris Recognition’s system employees namely workers, and also the FIRec system has a employees’ face and iris features and admin which had been determined in SRS document will be tested.</p>
@@ -81,7 +81,7 @@ Table of Contents
 
 1.4Terminology
 
-<img src="https://i.hizliresim.com/76n4vm.png">
+<a href="https://resimyukle.xyz/resim/QQ4TWO"><img src="https://i.resimyukle.xyz/QQ4TWO.png" /></a>
 
 	
 # 2.FEATURES TO BE TESTED
@@ -138,13 +138,11 @@ The participant can change volume by selecting the “Volume Setting” button.
 
 ### 5.1.2 Test Cases
 
-<img src="https://i.hizliresim.com/76n4LP.png">
-<img src="https://i.hizliresim.com/BLQkdV.png">
-<img src="https://i.hizliresim.com/1JWXbY.png">
-
+<a href="https://resimyukle.xyz/resim/2Ca3QJ"><img src="https://i.resimyukle.xyz/2Ca3QJ.png" /></a>
+<a href="https://resimyukle.xyz/resim/4czW3a"><img src="https://i.resimyukle.xyz/4czW3a.png" /></a>
+<a href="https://resimyukle.xyz/resim/14zPT5"><img src="https://i.resimyukle.xyz/14zPT5.png" /></a>
 
 ## 5.2	Pages
-
 
 ### 5.2.1	Subfeatures to be tested
 ### 5.2.1.1	Register Page
@@ -162,7 +160,7 @@ Admin can approve an application.
 
 ### 5.2.2	Test Cases
 
-<img src="https://i.hizliresim.com/1JWXWY.png">
+<a href="https://resimyukle.xyz/resim/AWA6BS"><img src="https://i.resimyukle.xyz/AWA6BS.png" /></a>
 
 
 ## 5.3	Face and Iris Recognition System
@@ -175,7 +173,7 @@ After giving image to iris recognition system, it will verify or reject the imag
 
 ### 5.3.2 Test Cases
 
-<img src="https://i.hizliresim.com/VrnbWP.png">
+<a href="https://resimyukle.xyz/resim/S2PdeV"><img src="https://i.resimyukle.xyz/S2PdeV.png" /></a>
  
 
 # 6.	Detailed Test Cases
