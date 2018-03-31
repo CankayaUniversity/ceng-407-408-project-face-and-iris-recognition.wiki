@@ -14,7 +14,7 @@ Table of Contents
 <ul>
 <li>3.1	Exit Criteria	</li></ul></li>
 <li>REFERENCES	</li>
-<li>5.	TEST DESIGN SPECIFICATIONS	
+<li>TEST DESIGN SPECIFICATIONS	
 <ul>
 <li>5.1	Graphical User Interface (GUI)	
 <ul>
@@ -29,39 +29,44 @@ Table of Contents
 <ul>	
 <li>5.1.1.2.1  Update Button</li>	
 <li>5.1.1.2.2  Approve Button</li>
-<li>5.1.1.2.3 Update an Employee Button</li></ul></ul></li></ul></li></ul></li>	
-5.2	Pages	
-5.2.1	Subfeatures to be tested	
-5.2.1.1	Register Page	
-5.2.1.2	Update Page	
-5.2.1.3	Update an employee	
-5.2.1.4	Delete an employee	
-5.2.1.5	Approve  Page	
-P_APP.02	
-5.3	Face and Iris Recognition System	
-5.3.1	Subfeatures to be tested	
-5.3.1.1	Face Recognition System	
-5.3.1.2	Iris Recognition System	
-6.	Detailed Test Cases	
-6.1	MM_REG_BTN.01	
-6.2	MM_VER_BTN.01	
-6.3	MM_ADLG.01	
-6.4	MM_ADLG.02	
-6.5	AD_UPD_BTN.01	
-6.6	AD_APP_BTN.01	
-6.7	AD_UP_EMP_BTN.01	
-6.8	AD_DEL_EMP_BTN.01	
-6.9	AD_MATCH_RATE_BTN.01	
-6.10	P_REG.01	
-6.11	P_UPD.01	
-6.12	P_APP.01	
-6.13	P_APP.02	
-6.14	P_UPD_EMP.01	
-6.15	P_DLT.01	
-6.16	F_REC.01	
-6.17	F_REC.02	
-6.18	I_REC.01	
-6.19	I_REC.02	
+<li>5.1.1.2.3 Update an Employee Button</li></ul></ul></li></ul></li>	
+<li>5.2	Pages	
+<ul>
+<li>5.2.1	Subfeatures to be tested	
+<ul>
+<li>5.2.1.1	Register Page	</li>
+<li>5.2.1.2	Update Page	</li>
+<li>5.2.1.3	Update an employee</li>	
+<li>5.2.1.4	Delete an employee</li>	
+<li>5.2.1.5	Approve  Page	</li>
+<li>P_APP.02</li></ul></li></ul></li>
+<li>5.3	Face and Iris Recognition System
+<ul>	
+<li>5.3.1	Subfeatures to be tested
+<ul>	
+<li>5.3.1.1	Face Recognition System	</li>
+<li>5.3.1.2	Iris Recognition System	</li><ul></li></ul></li></ul></li>	
+<li>Detailed Test Cases	
+<ul>
+<li>6.1	MM_REG_BTN.01	</li>
+<li>6.2	MM_VER_BTN.01	</li>
+<li>6.3	MM_ADLG.01</li>	
+<li>6.4	MM_ADLG.02</li>	
+<li>6.5	AD_UPD_BTN.01</li>	
+<li>6.6	AD_APP_BTN.01	</li>
+<li>6.7	AD_UP_EMP_BTN.01</li>	
+<li>6.8	AD_DEL_EMP_BTN.01</li>	
+<li>6.9	AD_MATCH_RATE_BTN.01</li>	
+<li>6.10	P_REG.01</li>	
+<li>6.11	P_UPD.01</li>	
+<li>6.12	P_APP.01</li>	
+<li>6.13	P_APP.02</li>	
+<li>6.14	P_UPD_EMP.01</li>	
+<li>6.15	P_DLT.01</li>	
+<li>6.16	F_REC.01</li>	
+<li>6.17	F_REC.02</li>	
+<li>6.18	I_REC.01</li>	
+<li>6.19	I_REC.02</li></ul></li>	
 
  
 1.	INTRODUCTION
