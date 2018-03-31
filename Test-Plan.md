@@ -71,29 +71,24 @@ Table of Contents
  
 # 1.	INTRODUCTION
 ## 1.1	Version Control
+<img src="https://i.hizliresim.com/jyOoVG.png">
 
-<img src="https://i.hizliresim.com/kOzlLv.png">
+## 1.2	Overview
+<p align="justify">The use case of Biometric Identification based on Face and Iris Recognition’s system employees namely workers, and also the FIRec system has a employees’ face and iris features and admin which had been determined in SRS document will be tested.</p>
 
-1.2	Overview
-The use case of Biometric Identification based on Face and Iris Recognition’s system employees namely workers, and also the FIRec system has a employees’ face and iris features and admin which had been determined in SRS document will be tested.
-
-1.3	Scope
-This document encapsulates the test plan of the use cases, test design specifications and the test cases correspond to test plan.
+## 1.3	Scope
+<p align="justify">This document encapsulates the test plan of the use cases, test design specifications and the test cases correspond to test plan.</p>
 
 1.4	Terminology
 
+<img src="https://i.hizliresim.com/76n4vm.png">
 
-Acronym	Definition
-GUI	Graphical User Interface (GUI)
 	
-	
+# 2.	FEATURES TO BE TESTED
+<p align="justify">This section lists and gives a brief description of all the major features to be tested. For each major feature there will be a Test Design Specification added at the end of this document.</p>
 
-
-2.	FEATURES TO BE TESTED
-This section lists and gives a brief description of all the major features to be tested. For each major feature there will be a Test Design Specification added at the end of this document.
-
-2.1	Graphical User Interface (GUI)
-In project, graphical user interface components are used. The GUI part is divided into three parts which are Main Menu, Admin Menu. Every part of the GUI also includes smaller parts. GUI part includes testing of the functions of GUI components which are used in the project such as button, panel, text, etc.
+## 2.1	Graphical User Interface (GUI)
+<p align="justify">In project, graphical user interface components are used. The GUI part is divided into three parts which are Main Menu, Admin Menu. Every part of the GUI also includes smaller parts. GUI part includes testing of the functions of GUI components which are used in the project such as button, panel, text, etc.</p>
 
 3.	ITEM PASS/FAIL CRITERIA
 3.1	Exit Criteria
