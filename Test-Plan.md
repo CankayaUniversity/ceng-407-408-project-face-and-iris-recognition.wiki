@@ -184,39 +184,39 @@ After giving image to iris recognition system, it will verify or reject the imag
 ### 6.2	MM_VER_BTN.01
 <a href="https://resimyukle.xyz/resim/Wc5KAL"><img src="https://i.resimyukle.xyz/Wc5KAL.png" /></a>
 ### 6.3	MM_ADLG.01
-
+<a href="https://resimyukle.xyz/resim/1aQ410"><img src="https://i.resimyukle.xyz/1aQ410.png" /></a>
 ### 6.4	MM_ADLG.02
-
+<a href="https://resimyukle.xyz/resim/JCIO5c"><img src="https://i.resimyukle.xyz/JCIO5c.png" /></a>
 ### 6.5	AD_UPD_BTN.01
-
+<a href="https://resimyukle.xyz/resim/PNPzPH"><img src="https://i.resimyukle.xyz/PNPzPH.png" /></a>
 ### 6.6	AD_APP_BTN.01
-
+<a href="https://resimyukle.xyz/resim/G4TVI3"><img src="https://i.resimyukle.xyz/G4TVI3.png" /></a>
 ### 6.7	AD_UP_EMP_BTN.01
-
+<a href="https://resimyukle.xyz/resim/M9SxGb"><img src="https://i.resimyukle.xyz/M9SxGb.png" /></a>
 ### 6.8	AD_DEL_EMP_BTN.01
-
+<a href="https://resimyukle.xyz/resim/bLT9KG"><img src="https://i.resimyukle.xyz/bLT9KG.png" /></a>
 ### 6.9	AD_MATCH_RATE_BTN.01
-
+<a href="https://resimyukle.xyz/resim/TO74JL"><img src="https://i.resimyukle.xyz/TO74JL.png" /></a>
 ### 6.10	  P_REG.01
-
+<a href="https://resimyukle.xyz/resim/SdzUOb"><img src="https://i.resimyukle.xyz/SdzUOb.png" /></a>
 ### 6.11	  P_UPD.01
-
+<a href="https://resimyukle.xyz/resim/3Q1f9R"><img src="https://i.resimyukle.xyz/3Q1f9R.png" /></a>
 ### 6.12	 P_APP.01
-
+<a href="https://resimyukle.xyz/resim/U3OzA3"><img src="https://i.resimyukle.xyz/U3OzA3.png" /></a>
 ### 6.13	P_APP.02
-
+<a href="https://resimyukle.xyz/resim/b3xGBx"><img src="https://i.resimyukle.xyz/b3xGBx.png" /></a>
 ### 6.14	  P_UPD_EMP.01
-
+<a href="https://resimyukle.xyz/resim/e987zI"><img src="https://i.resimyukle.xyz/e987zI.png" /></a>
 ### 6.15	  P_DLT.01
-
+<a href="https://resimyukle.xyz/resim/7Nzx2d"><img src="https://i.resimyukle.xyz/7Nzx2d.png" /></a>
 ### 6.16	F_REC.01
-
+<a href="https://resimyukle.xyz/resim/7VCfCU"><img src="https://i.resimyukle.xyz/7VCfCU.png" /></a>
 ### 6.17	F_REC.02
-
+<a href="https://resimyukle.xyz/resim/aMB9B5"><img src="https://i.resimyukle.xyz/aMB9B5.png" /></a>
 ### 6.18	I_REC.01
-
+<a href="https://resimyukle.xyz/resim/P1JIAH"><img src="https://i.resimyukle.xyz/P1JIAH.png" /></a>
 ### 6.19	I_REC.02
-
+<a href="https://resimyukle.xyz/resim/P8HJBV"><img src="https://i.resimyukle.xyz/P8HJBV.png" /></a>
 
 
 
