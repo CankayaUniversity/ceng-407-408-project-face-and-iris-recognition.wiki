@@ -179,43 +179,43 @@ After giving image to iris recognition system, it will verify or reject the imag
  
 
 # 6.	Detailed Test Cases
-## 6.1	MM_REG_BTN.01
+### 6.1	MM_REG_BTN.01
+<a href="https://resimyukle.xyz/resim/ONKxW9"><img src="https://i.resimyukle.xyz/ONKxW9.png" /></a>
+### 6.2	MM_VER_BTN.01
+<a href="https://resimyukle.xyz/resim/Wc5KAL"><img src="https://i.resimyukle.xyz/Wc5KAL.png" /></a>
+### 6.3	MM_ADLG.01
 
-6.2	MM_VER_BTN.01
+### 6.4	MM_ADLG.02
 
-6.3	MM_ADLG.01
+### 6.5	AD_UPD_BTN.01
 
-6.4	MM_ADLG.02
+### 6.6	AD_APP_BTN.01
 
-6.5	AD_UPD_BTN.01
+### 6.7	AD_UP_EMP_BTN.01
 
-6.6	AD_APP_BTN.01
+### 6.8	AD_DEL_EMP_BTN.01
 
-6.7	AD_UP_EMP_BTN.01
+### 6.9	AD_MATCH_RATE_BTN.01
 
-6.8	AD_DEL_EMP_BTN.01
+### 6.10	  P_REG.01
 
-6.9	AD_MATCH_RATE_BTN.01
+### 6.11	  P_UPD.01
 
-6.10	  P_REG.01
+### 6.12	 P_APP.01
 
-6.11	  P_UPD.01
+### 6.13	P_APP.02
 
-6.12	 P_APP.01
+### 6.14	  P_UPD_EMP.01
 
-6.13	P_APP.02
+### 6.15	  P_DLT.01
 
-6.14	  P_UPD_EMP.01
+### 6.16	F_REC.01
 
-6.15	  P_DLT.01
+### 6.17	F_REC.02
 
-6.16	F_REC.01
+### 6.18	I_REC.01
 
-6.17	F_REC.02
-
-6.18	I_REC.01
-
-6.19	I_REC.02
+### 6.19	I_REC.02
 
 
 
