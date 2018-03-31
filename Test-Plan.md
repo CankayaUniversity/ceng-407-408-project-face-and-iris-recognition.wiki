@@ -24,11 +24,12 @@ Table of Contents
 <ul>
 <li>5.1.1.1.1	Register Button	</li>
 <li>5.1.1.1.2	Verify Button</li>	
-<li>5.1.1.1.3  Admin Login Button	</li></ul></li></ul></li></ul></li></ul></li>
-5.1.1.2	Admin Menu	
-5.1.1.2.1  Update Button	
-5.1.1.2.2  Approve Button	
-5.1.1.2.3 Update an Employee Button	
+<li>5.1.1.1.3  Admin Login Button	</li></ul></li>
+<li>5.1.1.2	Admin Menu
+<ul>	
+<li>5.1.1.2.1  Update Button</li>	
+<li>5.1.1.2.2  Approve Button</li>
+<li>5.1.1.2.3 Update an Employee Button</li></ul></ul></li></ul></li></ul></li>	
 5.2	Pages	
 5.2.1	Subfeatures to be tested	
 5.2.1.1	Register Page	
@@ -47,35 +48,20 @@ P_APP.02
 6.3	MM_ADLG.01	
 6.4	MM_ADLG.02	
 6.5	AD_UPD_BTN.01	
-6.6	GUI.P_BTN.01	
-6.7	GUI.CNT_BTN.01	
-6.8	GUI.CVS_BTN.01	
-6.9	GUI.DINS_BTN.01	
-6.10	GUI.SST.01	
-6.11	GUI.SST.02	
-6.12	GUI.DS_PNL.01	
-6.13	GUI.DS_PNL.02	
-6.14	GUI.SBS.01	
-6.15	GUI.OP.01	
-6.16	GUI.IP.01	
-6.17	GUI.ADC_ADDQ.01	
-6.18	GUI.ADC_ADDQ.02	
-6.19	GUI.ADC_ADDQ.03	
-6.20	GUI.ADC_DELQ.01	
-6.21	GUI.ADC_DELQ.02	
-6.22	GUI.ADC_UPDQ.01	
-6.23	TM.AV.01	
-6.24	TM.AV.02	
-6.25	TM.TQ.01	
-6.26	TM.TQ.02	
-6.27	TM.TQ.03	
-6.28	TM.APRAC.01	
-6.29	TM.INTWS.01	
-6.30	TM.INTWS.02	
-6.31	BM.ES.01	
-6.34	BM.ES.03	
-6.36	BM.ES.05	
-6.38	BM.ES.07	
+6.6	AD_APP_BTN.01	
+6.7	AD_UP_EMP_BTN.01	
+6.8	AD_DEL_EMP_BTN.01	
+6.9	AD_MATCH_RATE_BTN.01	
+6.10	P_REG.01	
+6.11	P_UPD.01	
+6.12	P_APP.01	
+6.13	P_APP.02	
+6.14	P_UPD_EMP.01	
+6.15	P_DLT.01	
+6.16	F_REC.01	
+6.17	F_REC.02	
+6.18	I_REC.01	
+6.19	I_REC.02	
 
  
 1.	INTRODUCTION
