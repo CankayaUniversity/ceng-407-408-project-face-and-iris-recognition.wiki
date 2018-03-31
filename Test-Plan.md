@@ -69,11 +69,10 @@ Table of Contents
 <li>6.19	I_REC.02</li></ul></li>	
 
  
-1.	INTRODUCTION
-1.1	Version Control
+# 1.	INTRODUCTION
+## 1.1	Version Control
 
-Version No	Description of Changes	Date
-1.0	First Version	March 13, 2018
+<img src="https://i.hizliresim.com/kOzlLv.png">
 
 1.2	Overview
 The use case of Biometric Identification based on Face and Iris Recognition’s system employees namely workers, and also the FIRec system has a employees’ face and iris features and admin which had been determined in SRS document will be tested.
