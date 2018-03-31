@@ -79,204 +79,107 @@ Table of Contents
 ## 1.3	Scope
 <p align="justify">This document encapsulates the test plan of the use cases, test design specifications and the test cases correspond to test plan.</p>
 
-1.4	Terminology
+1.4Terminology
 
 <img src="https://i.hizliresim.com/76n4vm.png">
 
 	
-# 2.	FEATURES TO BE TESTED
-<p align="justify">This section lists and gives a brief description of all the major features to be tested. For each major feature there will be a Test Design Specification added at the end of this document.</p>
+# 2.FEATURES TO BE TESTED
+<p align="justify">This section lists and gives a brief description of all the major features to be tested. For each major feature, there will be a Test Design Specification added at the end of this document.</p>
 
 ## 2.1	Graphical User Interface (GUI)
 <p align="justify">In project, graphical user interface components are used. The GUI part is divided into three parts which are Main Menu, Admin Menu. Every part of the GUI also includes smaller parts. GUI part includes testing of the functions of GUI components which are used in the project such as button, panel, text, etc.</p>
 
-3.	ITEM PASS/FAIL CRITERIA
-3.1	Exit Criteria
+# 3.ITEM PASS/FAIL CRITERIA
+## 3.1	Exit Criteria
 
-•	100% of the test cases are executed
-•	99.9% of the test cases passed
-•	All High and Medium Priority test cases passed
+* 100% of the test cases are executed
+* 99.9% of the test cases passed
+* All High and Medium Priority test cases passed
 
-4.	REFERENCES
-[1] Group14_SRS_100,  March 13, 2018
-[2] Group14_SDD_100, March 13,2018
+# 4.REFERENCES
+1. Group14_SRS_100,  March 13, 2018
+1. Group14_SDD_100, March 13,2018
  
 
-5.	TEST DESIGN SPECIFICATIONS
-5.1	Graphical User Interface (GUI)
+# 5.TEST DESIGN SPECIFICATIONS
+## 5.1	Graphical User Interface (GUI)
 
-5.1.1	Subfeatures to be tested
-5.1.1.1	Main Menu
+### 5.1.1	Subfeatures to be tested
+### 5.1.1.1	Main Menu
 
-5.1.1.1.1	 Register Button
-Participant can select the register button. If Register Button is selected, the employee will fill information about him/herself, then the camera will take a photo which includes face and iris features of the employee.
+### 5.1.1.1.1	 Register Button
+<p align="justify">The participant can select the register button. If Register Button is selected, the employee will fill information about him/herself, then the camera will take a photo which includes face and iris features of the employee.</p>
 
-5.1.1.1.2	 Verify Button
-Participant can select the verify button. If the face and iris data of person match is correct, it verifies.
+### 5.1.1.1.2	 Verify Button
+<p align="justify">A participant can select the verify button. If the face and iris data of person match is correct, it verifies.</p>
 
-5.1.1.1.3  Admin Login Button
-Admin have to login to the system by entering password for being able to change question.
+### 5.1.1.1.3  Admin Login Button
+<p align="justify">Admin has to login to the system by entering the password for being able to change the question.</p>
 
-5.1.1.2	Admin Menu
+### 5.1.1.2	Admin Menu
 
-5.1.1.2.1  Update Button
-Participant can continue simulation by selecting the “Continue” button.
+### 5.1.1.2.1  Update Button
+The participant can continue simulation by selecting the “Continue” button.
 
- 5.1.1.2.2  Approve Button
-Participant can change volume by selecting the “Volume Setting” button.
+###  5.1.1.2.2  Approve Button
+The participant can change volume by selecting the “Volume Setting” button.
  
 
-5.1.1.2.3 Update an Employee Button
-Participant can gain information about how to use the simulation with selecting “Display Instruction” button. This button displays a panel which includes instructions about how to use the simulation.
+### 5.1.1.2.3 Update an Employee Button
+<p align="justify">The participant can gain information about how to use the simulation with selecting “Display Instruction” button. This button displays a panel which includes instructions about how to use the simulation.</p>
 
-5.1.1.2.4 Delete an Employee Button
-Participant can gain information about how to use the simulation with selecting “Display Instruction” button. This button provide to remove the employee.
+### 5.1.1.2.4 Delete an Employee Button
+<p align="justify">The participant can gain information about how to use the simulation with selecting “Display Instruction” button. This button provides to remove the employee.</p>
 
-5.1.1.2.5 Set Match Rate Button
-Participant can gain information about how to use the simulation with selecting “Display Instruction” button. This button displays a match rate which includes matching rate of the employee.
-
-
-5.1.2 Test Cases
-
-TC ID	Requirements	Priority	Scenario Description
-MM_REG_BTN.01	
-	
-L	
-Select “REGISTER” button. After selecting, register page will be displayed.
-
-TC ID	Requirements	Priority	Scenario Description
-MM_VER_BTN.01	
-	
-H	Select “Verify” button. After selecting, your face’s photo will be send to FIRec System then response of FIRec system will be appeared on the screen.
-
-TC ID	Requirements	Priority	Scenario Description
-
-MM_ADLG.01	
-	
-H	
-Enter a valid password.
-
-MM_ADLG.02	
-	
-H	
-Enter an invalid password.
+### 5.1.1.2.5 Set Match Rate Button
+<p align="justify">The participant can gain information about how to use the simulation with selecting “Display Instruction” button. This button displays a match rate which includes matching the rate of the employee.</p>
 
 
+### 5.1.2 Test Cases
 
-TC ID	Requirements	Priority	Scenario Description
-AD_UPD_BTN.01	
-	
-M	
-Select “UPDATE” button. After selecting, update page will be displayed.
-
-TC ID	Requirements	Priority	Scenario Description
-AD_APP_BTN.01	
-3.2.1	
-H	Select “APPROVE” button. After selecting information of the employees will be approved.
-AD_UP_EMP_BTN.01	
-3.2.1	
-M	Select “UPDATE AN EMPLOYEE” button. After selecting, update an employee page will be display.
-AD_DEL_EMP_BTN.01	
-3.2.1	
-M	Select “DELETE AN EMPLOYEE” button. After selecting, delete page will bi displayed.
-AD_MATCH-RATE _BTN.01	
-3.2.1	
-H	Select “SET MATCH RATE” button. After selecting, matching rate will be changed.
- 
+<img src="https://i.hizliresim.com/76n4LP.png">
+<img src="https://i.hizliresim.com/BLQkdV.png">
+<img src="https://i.hizliresim.com/1JWXbY.png">
 
 
+## 5.2	Pages
 
-5.2	Pages
 
-
-5.2.1	Subfeatures to be tested
-5.2.1.1	Register Page
+### 5.2.1	Subfeatures to be tested
+### 5.2.1.1	Register Page
 To register an employee.
 
-5.2.1.2	Update Page
+### 5.2.1.2	Update Page
 
 Admin can update himself/herself.
-5.2.1.3	Update an employee
+### 5.2.1.3	Update an employee
 Admin can update an employee.
-5.2.1.4	Delete an employee
+### 5.2.1.4	Delete an employee
 Admin can delete an employee.
-5.2.1.5	Approve  Page
+### 5.2.1.5	Approve  Page
 Admin can approve an application.
 
-5.2.2	Test Cases
+### 5.2.2	Test Cases
+
+<img src="https://i.hizliresim.com/1JWXWY.png">
 
 
+## 5.3	Face and Iris Recognition System
 
-TC ID	Requirements	Priority	Scenario Description
-
-P_REG.01		
-M	
-User will enter his/her information then, user will click next button then system will take photo of user’s face. 
-
-TC ID	Requirements	Priority	Scenario Description
-
-P_UPD.01	
-	
-L	Admin will re-enter his/her information, then admin will click next button then system will take photo of the admin’s face.
-
-
-TC ID	Requirements	Priority	Scenario Description
-
-P_APP.01	
-	
-H	 Unanswered applications will be listed on the screen. Admin will click approve button to approve an application.  
-P_APP.02		H	Unanswered applcations will be listed on the screen. Admin will click cancel button to cancel an application.
-
-TC ID	Requirements	Priority	Scenario Description
-
-P_UPD_EMP.01	
-	
-L	Employees will be listed, then admin will re-enter his/her information, then admin will click next button then system will take photo of the employee’s face.
-
-P_DLT.01	
-	
-M	
-Employess will be listed, then admin will choose an employee that will be deleted, then employee will be deleted.
-
-
-5.3	Face and Iris Recognition System
-
-5.3.1	Subfeatures to be tested
-5.3.1.1	Face Recognition System
+### 5.3.1	Subfeatures to be tested
+### 5.3.1.1	Face Recognition System
 After giving image to face recognition system, it will verify or reject the image.
-5.3.1.2	Iris Recognition System
+### 5.3.1.2	Iris Recognition System
 After giving image to iris recognition system, it will verify or reject the image.
 
-5.3.2 Test Cases
+### 5.3.2 Test Cases
 
-TC ID	Requirements	Priority	Scenario Description
-
-F_REC.01	
-	
-H	
-Give a valid image.
-
-F_REC.02	
-	
-H	
-Give a invalid image.
-
-
-
-TC ID	Requirements	Priority	Scenario Description
-
-I_REC.01	
-	
-H	
-Give a valid image.
-
-I_REC.02		
-H	
-  Give a invalid image.
+<img src="https://i.hizliresim.com/VrnbWP.png">
  
 
-6.	Detailed Test Cases
-6.1	MM_REG_BTN.01
+# 6.	Detailed Test Cases
+## 6.1	MM_REG_BTN.01
 
 TC_ID	  MM_REG_BTN.01
 Purpose	Starts register page correctly.
