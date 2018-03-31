@@ -7,20 +7,23 @@ Table of Contents
 <li>1.2	Overview	</li>
 <li>1.3	Scope	</li>
 <li>1.4	Terminology	</li></ul></li>
-<li>2.	FEATURES TO BE TESTED	
+<li>FEATURES TO BE TESTED	
 <ul>
 <li>2.1	Graphical User Interface (GUI)	</li></ul></li>
-<li>3.	ITEM PASS/FAIL CRITERIA	
+<li>ITEM PASS/FAIL CRITERIA	
 <ul>
 <li>3.1	Exit Criteria	</li></ul></li>
-4.	REFERENCES	
-5.	TEST DESIGN SPECIFICATIONS	
-5.1	Graphical User Interface (GUI)	
-5.1.1	Subfeatures to be tested	
-5.1.1.1	Main Menu	
-5.1.1.1.1	Register Button	
-5.1.1.1.2	Verify Button	
-5.1.1.1.3  Admin Login Button	
+<li>REFERENCES	</li>
+<li>5.	TEST DESIGN SPECIFICATIONS	
+<ul>
+<li>5.1	Graphical User Interface (GUI)	
+<ul>
+<li>5.1.1	Subfeatures to be tested
+<ul>	
+<li>5.1.1.1	Main Menu</li>	
+<li>5.1.1.1.1	Register Button	</li>
+<li>5.1.1.1.2	Verify Button</li>	
+<li>5.1.1.1.3  Admin Login Button	</li></ul></li></ul></li></ul></li>
 5.1.1.2	Admin Menu	
 5.1.1.2.1  Update Button	
 5.1.1.2.2  Approve Button	
