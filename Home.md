@@ -15,7 +15,7 @@ Co-Advisor: Doç. Dr. Reza ZARE HASSANPOUR
 * Literature Review
 * Software Requirements Specifications
 * Software Design Document
-* <a href="https://github.com/CankayaUniversity/ceng-407-408-project-face-and-iris-recognition/blob/master/Project-Report-Face%26Iris%20Recognition(Installation%20guide%20and%20User%20Manual%20exist).pdf">Project Report(Installation guide/User Manual included) </a>
+* <a href="https://github.com/CankayaUniversity/ceng-407-408-project-face-and-iris-recognition/blob/master/Project-Report-Face%26Iris%20Recognition(Installation%20guide%20and%20User%20Manual%20exist).pdf">Project Report (Installation guide/User Manual included) </a>
 * <a href="https://github.com/CankayaUniversity/ceng-407-408-project-face-and-iris-recognition/blob/master/CENG407_Presentation.pdf">Project Presentation</a>
 * <a href="https://docs.google.com/spreadsheets/d/1uJIWN_KznFZaStqE2JAyxpgUy61TT5rk7eubwoehP90/edit#gid=0">Project Work Plan</a>
 * <a href="https://docs.wixstatic.com/ugd/ff4505_4d31da13c02f473bbd58452c95fc6df6.pdf">Project Poster</a>
