@@ -20,3 +20,4 @@ Co-Advisor: Doç. Dr. Reza ZARE HASSANPOUR
 * <a href="https://docs.google.com/spreadsheets/d/1uJIWN_KznFZaStqE2JAyxpgUy61TT5rk7eubwoehP90/edit#gid=0">Project Work Plan</a>
 * <a href="https://docs.wixstatic.com/ugd/ff4505_4d31da13c02f473bbd58452c95fc6df6.pdf">Project Poster</a>
 * <a href="https://www.youtube.com/watch?v=ip7R2k_iU0Q&feature=youtu.be">Project Video</a>
+* <a href="https://docs.wixstatic.com/ugd/ff4505_0038378daeb5464bb615c7cddad5f119.pdf">FIRec Presentation-408</a>
